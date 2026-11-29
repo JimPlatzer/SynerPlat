@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-11-28T07:54:50.660Z",
-  "weekRange": "2026.11.21—11.28",
+  "updatedAt": "2026-11-29T07:33:28.733Z",
+  "weekRange": "2026.11.22—11.29",
   "monthLabel": "2026年11月",
   "stories": [
+    {
+      "id": "doi-10-1007-s43621-026-05082-9",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Corporate climate risk attention improves ESG performance through transparency, media oversight, and green innovation with supply chain spillovers",
+      "summary": "Abstract Climate risk poses a systemic economic threat to firms. Yet the role of managerial cognition-specifically, how climate risk attention (CRA) translates macro-level pressures into micro-level governance responses-remains underexplored. This study examines the impact of CRA on corporate ESG performance, its transmission mechanisms, and its boundary con…",
+      "score": 8,
+      "publishedDate": "2026.11.29",
+      "eventDate": "2026.11.29",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05082-9",
+      "tags": [
+        "气候与碳",
+        "供应链与出海",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "govuk-www-gov-uk-government-news-rpc-statement-impact-of-energy-independence-b",
       "sector": "新能源",
@@ -249,46 +268,19 @@
         "气候与碳",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02647-5",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "A systematic review of artificial intelligence methods and data constraints in ESG financial intelligence with implications for emerging markets",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.11.21",
-      "eventDate": "2026.11.21",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s44163-026-02647-5",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05399-5",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Sustainable chemistry for the production of clean and renewable energy and its role in climate action",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.11.21",
-      "eventDate": "2026.11.21",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05399-5",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s43621-026-05082-9",
+      "date": "2026-11-29",
+      "terms": [
+        "企业出海",
+        "电力系统",
+        "气候风险",
+        "供应链与出海"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-04975-z",
       "date": "2026-11-27",
@@ -432,23 +424,6 @@
         "新兴行业",
         "政策监管",
         "气候风险"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02647-5",
-      "date": "2026-11-21",
-      "terms": [
-        "人工智能",
-        "学术研究"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05399-5",
-      "date": "2026-11-21",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型"
       ]
     },
     {
@@ -811,36 +786,6 @@
         "能源效率",
         "工作论文"
       ]
-    },
-    {
-      "id": "fr-2026-22082",
-      "date": "2026-10-29",
-      "terms": [
-        "高排放行业",
-        "政策监管",
-        "碳与排放"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-environment-secretary-commits-to-take-further",
-      "date": "2026-10-29",
-      "terms": [
-        "高排放行业",
-        "政策监管",
-        "污染防治",
-        "水资源"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02607-z",
-      "date": "2026-10-29",
-      "terms": [
-        "人工智能",
-        "政策监管",
-        "电力系统",
-        "气候披露",
-        "学术研究"
-      ]
     }
   ],
   "sectorInsights": [
@@ -848,6 +793,12 @@
       "新兴行业",
       "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       2,
+      "→"
+    ],
+    [
+      "企业出海",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
       "→"
     ],
     [
@@ -872,16 +823,24 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "新兴行业、区域环境治理、新能源构成过去七日的主要行业信号",
-      "range": "2026.11.21—11.28",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "新兴行业、企业出海、区域环境治理构成过去七日的主要行业信号",
+      "range": "2026.11.22—11.29",
+      "copy": "过去7天当前保留 6 条达到主门槛的重大动态，并展示 8 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
+        [
+          "政策监管",
+          10
+        ],
+        [
+          "气候风险",
+          10
+        ],
         [
           "能源转型",
           10
         ],
         [
-          "政策监管",
+          "工作论文",
           9
         ],
         [
@@ -889,12 +848,20 @@
           9
         ],
         [
-          "工作论文",
-          8
+          "电力系统",
+          7
         ],
         [
-          "气候风险",
-          8
+          "供应链与出海",
+          6
+        ],
+        [
+          "自然与生物多样性",
+          6
+        ],
+        [
+          "高排放行业",
+          6
         ],
         [
           "人工智能",
@@ -905,39 +872,23 @@
           5
         ],
         [
-          "电力系统",
-          5
-        ],
-        [
-          "自然与生物多样性",
-          5
-        ],
-        [
-          "高排放行业",
-          5
-        ],
-        [
-          "供应链与出海",
-          4
-        ],
-        [
           "新兴行业",
-          4
+          5
         ],
         [
           "水资源",
-          4
+          5
         ],
         [
           "绿色金融",
-          4
+          5
         ],
         [
-          "区域环境治理",
+          "企业出海",
           3
         ],
         [
-          "学术研究",
+          "区域环境治理",
           3
         ],
         [
@@ -969,19 +920,19 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.10.29—11.28",
-      "copy": "过去30天词频基于 58 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.10.30—11.29",
+      "copy": "过去30天词频基于 54 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
           10
         ],
         [
-          "政策监管",
-          9
+          "新能源",
+          8
         ],
         [
-          "新能源",
+          "政策监管",
           8
         ],
         [
@@ -990,26 +941,22 @@
         ],
         [
           "碳与排放",
-          6
+          5
         ],
         [
           "绿色金融",
           5
         ],
         [
-          "人工智能",
-          5
+          "气候风险",
+          4
         ],
         [
           "电力系统",
           4
         ],
         [
-          "气候风险",
-          4
-        ],
-        [
-          "可再生能源",
+          "人工智能",
           4
         ],
         [
@@ -1017,11 +964,19 @@
           4
         ],
         [
-          "高排放行业",
+          "供应链与出海",
           4
         ],
         [
-          "供应链与出海",
+          "可再生能源",
+          4
+        ],
+        [
+          "高排放行业",
+          3
+        ],
+        [
+          "企业出海",
           3
         ],
         [
@@ -1033,19 +988,7 @@
           3
         ],
         [
-          "企业出海",
-          3
-        ],
-        [
-          "气候披露",
-          3
-        ],
-        [
           "气候适应",
-          3
-        ],
-        [
-          "污染防治",
           3
         ],
         [
@@ -1053,11 +996,15 @@
           3
         ],
         [
-          "学术研究",
+          "数据中心",
           3
         ],
         [
-          "数据中心",
+          "气候披露",
+          3
+        ],
+        [
+          "污染防治",
           3
         ],
         [
@@ -1080,6 +1027,15 @@
     }
   },
   "monthlyHighlights": [
+    {
+      "date": "11.29",
+      "title": "Corporate climate risk attention improves ESG performance through transparency, media oversight, and green innovation with supply chain spillovers",
+      "summary": "Abstract Climate risk poses a systemic economic threat to firms. Yet the role of managerial cognition-specifically, how climate risk attention (CRA) translates macro-level pressures into micro-level governance responses-remains underexplored. This study examines the impact of CRA on corporate ESG performance, its transmission mechanisms, and its boundary con…",
+      "sector": "企业出海",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05082-9",
+      "score": 8
+    },
     {
       "date": "11.26",
       "title": "英国监管政策委员会发布《能源独立法案》影响评估意见",
@@ -1250,15 +1206,6 @@
       "source": "Frontiers Media SA",
       "url": "https://doi.org/10.3389/frai.2026.1943572",
       "score": 8
-    },
-    {
-      "date": "10.14",
-      "title": "Governance quality and the renewable-electricity transition: evidence from a 195-country panel, 2000–2023",
-      "summary": "Whether the quality of a country’s institutions shapes how fast it decarbonizes its power sector remains contested, and much of the evidence comes from single regions or now-dated samples. This study links the six World Bank Worldwide Governance Indicators to the renewable share of electricity generation for 195 countries over 2000–2023 (4,359 country-years)…",
-      "sector": "新能源",
-      "source": "Frontiers Media SA",
-      "url": "https://doi.org/10.3389/fenrg.2026.1939944",
-      "score": 8
     }
   ],
   "annualHighlights": [
@@ -1313,7 +1260,7 @@
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 31
+      "items": 27
     },
     {
       "source": "arXiv",
@@ -1321,7 +1268,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 9,
+  "verifiedCandidateCount": 8,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,

@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-28T07:54:50.660Z",
+  "updatedAt": "2026-11-29T07:33:28.733Z",
   "items": [
+    {
+      "id": "doi-10-1007-s43621-026-05082-9",
+      "type": "学术论文",
+      "title": "Corporate climate risk attention improves ESG performance through transparency, media oversight, and green innovation with supply chain spillovers",
+      "publisher": "Springer Science and Business Media LLC",
+      "date": "2026-11-29",
+      "publishedDate": "2026-11-29",
+      "eventDate": "2026-11-29",
+      "dateNote": "论文发表",
+      "sector": "企业出海",
+      "tags": [
+        "气候与碳",
+        "供应链与出海",
+        "同行评审状态待核"
+      ],
+      "summary": "Abstract Climate risk poses a systemic economic threat to firms. Yet the role of managerial cognition-specifically, how climate risk attention (CRA) translates macro-level pressures into micro-level governance responses-remains underexplored. This study examines the impact of CRA on corporate ESG performance, its transmission mechanisms, and its boundary con…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://doi.org/10.1007/s43621-026-05082-9",
+      "featured": false
+    },
     {
       "id": "doi-10-1186-s13705-026-00621-8",
       "type": "学术论文",
