@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-11-29T07:33:28.733Z",
+  "updatedAt": "2026-11-30T08:30:17.578Z",
   "items": [
+    {
+      "id": "doi-10-1007-s43937-026-00227-3",
+      "type": "学术论文",
+      "title": "Evaluating the structural limits of the Philippines renewable energy transition under Republic Act of 9513",
+      "publisher": "Springer Science and Business Media LLC",
+      "date": "2026-11-29",
+      "publishedDate": "2026-11-29",
+      "eventDate": "2026-11-29",
+      "dateNote": "论文发表",
+      "sector": "新能源",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "同行评审状态待核"
+      ],
+      "summary": "Abstract The Philippines enacted the Republic Act No. 9513 to establish a legislative foundation for the transition to sustainable energy, designed to achieve a 35% renewable generation share by 2030 and 50% by 2040 under the Philippine Energy Plan (PEP 2023–2050). Despite having a legislative framework, a profound disconnect in deployment remains between su…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://doi.org/10.1007/s43937-026-00227-3",
+      "featured": false
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37478v1",
+      "type": "工作论文",
+      "title": "A Scopus-Based Scoping Review of Semantic Web Technologies for Transport Decarbonisation",
+      "publisher": "arXiv",
+      "date": "2026-11-27",
+      "publishedDate": "2026-11-27",
+      "eventDate": "2026-11-27",
+      "dateNote": "预印本发布",
+      "sector": "高排放行业",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ],
+      "summary": "Transport is a core component of modern economies, producing approximately $6.9 trillion of global GDP. However, it also contributes a fifth of total global greenhouse gas emissions. Decarbonising transport is therefore crucial and urgent for meeting climate change goals, yet progress towards these targets is frustrated by fragmented data, heterogeneous syst…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "http://arxiv.org/abs/2611.37478v1",
+      "featured": false
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37476v1",
+      "type": "工作论文",
+      "title": "A mathematical theory and governed graph architecture for composable Earth and ecosystem modeling",
+      "publisher": "arXiv",
+      "date": "2026-11-27",
+      "publishedDate": "2026-11-27",
+      "eventDate": "2026-11-27",
+      "dateNote": "预印本发布",
+      "sector": "新能源",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ],
+      "summary": "Projecting coupled biosphere feedbacks under climate change requires models that couple radiation, soil water, plant physiology and atmospheric chemistry from leaves to planetary grids. Contemporary ecosystem and Earth system codes join these processes through informal conventions: interfaces inspect unit strings alone, spatial aggregation relies on conserve…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "http://arxiv.org/abs/2611.37476v1",
+      "featured": false
+    },
     {
       "id": "doi-10-1007-s43621-026-05082-9",
       "type": "学术论文",

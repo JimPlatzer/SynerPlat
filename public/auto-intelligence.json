@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T07:33:28.733Z",
-  "weekRange": "2026.11.22—11.29",
+  "updatedAt": "2026-11-30T08:30:17.578Z",
+  "weekRange": "2026.11.23—11.30",
   "monthLabel": "2026年11月",
   "stories": [
     {
@@ -102,27 +102,28 @@
         "绿色金融",
         "行业报告"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-cop31-outcomes-your-questions-answered",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "国际气候政策",
-      "title": "COP31 Outcomes - your questions answered",
-      "summary": "英国政府对COP31谈判结果作出说明：大会未能就主席国提出的《安塔利亚公约》（Antalya Pact）达成全面一致，但其他谈判议题和自愿承诺仍有进展。该页面是英国政府对会议结果的解释，不是COP正式决定文本；后续评估应以联合国气候变化框架公约公布的最终文件为准。",
-      "score": 6,
-      "publishedDate": "2026.11.22",
-      "eventDate": "2026.11.22",
-      "dateNote": "发布日期为2026-11-22；页面为COP31结果问答，大会于11月22日闭幕。",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/cop31-outcomes-your-questions-answered",
-      "tags": [
-        "气候与碳",
-        "政策法规"
-      ]
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1007-s43937-026-00227-3",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Evaluating the structural limits of the Philippines renewable energy transition under Republic Act of 9513",
+      "summary": "Abstract The Philippines enacted the Republic Act No. 9513 to establish a legislative foundation for the transition to sustainable energy, designed to achieve a 35% renewable generation share by 2030 and 50% by 2040 under the Philippine Energy Plan (PEP 2023–2050). Despite having a legislative framework, a profound disconnect in deployment remains between su…",
+      "score": 7,
+      "publishedDate": "2026.11.29",
+      "eventDate": "2026.11.29",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43937-026-00227-3",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-04975-z",
       "sector": "人工智能",
@@ -157,6 +158,42 @@
       "tags": [
         "能源转型",
         "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37478v1",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "A Scopus-Based Scoping Review of Semantic Web Technologies for Transport Decarbonisation",
+      "summary": "Transport is a core component of modern economies, producing approximately $6.9 trillion of global GDP. However, it also contributes a fifth of total global greenhouse gas emissions. Decarbonising transport is therefore crucial and urgent for meeting climate change goals, yet progress towards these targets is frustrated by fragmented data, heterogeneous syst…",
+      "score": 6,
+      "publishedDate": "2026.11.27",
+      "eventDate": "2026.11.27",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2611.37478v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37476v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "A mathematical theory and governed graph architecture for composable Earth and ecosystem modeling",
+      "summary": "Projecting coupled biosphere feedbacks under climate change requires models that couple radiation, soil water, plant physiology and atmospheric chemistry from leaves to planetary grids. Contemporary ecosystem and Earth system codes join these processes through informal conventions: interfaces inspect unit strings alone, spatial aggregation relies on conserve…",
+      "score": 6,
+      "publishedDate": "2026.11.27",
+      "eventDate": "2026.11.27",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2611.37476v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
       ]
     },
     {
@@ -282,6 +319,15 @@
       ]
     },
     {
+      "id": "doi-10-1007-s43937-026-00227-3",
+      "date": "2026-11-29",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型"
+      ]
+    },
+    {
       "id": "doi-10-1007-s43621-026-04975-z",
       "date": "2026-11-27",
       "terms": [
@@ -307,6 +353,27 @@
         "可再生能源",
         "能源转型",
         "气候风险"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37478v1",
+      "date": "2026-11-27",
+      "terms": [
+        "高排放行业",
+        "气候风险",
+        "碳与排放",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2611-37476v1",
+      "date": "2026-11-27",
+      "terms": [
+        "新能源",
+        "电力系统",
+        "气候风险",
+        "水资源",
+        "工作论文"
       ]
     },
     {
@@ -415,15 +482,6 @@
         "高排放行业",
         "碳与排放",
         "工作论文"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-cop31-outcomes-your-questions-answered",
-      "date": "2026-11-22",
-      "terms": [
-        "新兴行业",
-        "政策监管",
-        "气候风险"
       ]
     },
     {
@@ -774,27 +832,9 @@
         "供应链与出海",
         "工作论文"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2610-41103v1",
-      "date": "2026-10-30",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "能源转型",
-        "电力系统",
-        "能源效率",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
-    [
-      "新兴行业",
-      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      2,
-      "→"
-    ],
     [
       "企业出海",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
@@ -803,6 +843,12 @@
     ],
     [
       "区域环境治理",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
+      "→"
+    ],
+    [
+      "新兴行业",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -823,12 +869,16 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "新兴行业、企业出海、区域环境治理构成过去七日的主要行业信号",
-      "range": "2026.11.22—11.29",
-      "copy": "过去7天当前保留 6 条达到主门槛的重大动态，并展示 8 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海、区域环境治理、新兴行业构成过去七日的主要行业信号",
+      "range": "2026.11.23—11.30",
+      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "政策监管",
+          "工作论文",
+          10
+        ],
+        [
+          "新能源",
           10
         ],
         [
@@ -840,31 +890,19 @@
           10
         ],
         [
-          "工作论文",
-          9
-        ],
-        [
-          "新能源",
-          9
+          "政策监管",
+          8
         ],
         [
           "电力系统",
+          8
+        ],
+        [
+          "高排放行业",
           7
         ],
         [
           "供应链与出海",
-          6
-        ],
-        [
-          "自然与生物多样性",
-          6
-        ],
-        [
-          "高排放行业",
-          6
-        ],
-        [
-          "人工智能",
           5
         ],
         [
@@ -872,16 +910,24 @@
           5
         ],
         [
-          "新兴行业",
-          5
-        ],
-        [
           "水资源",
           5
         ],
         [
-          "绿色金融",
+          "自然与生物多样性",
           5
+        ],
+        [
+          "人工智能",
+          4
+        ],
+        [
+          "碳与排放",
+          4
+        ],
+        [
+          "绿色金融",
+          4
         ],
         [
           "企业出海",
@@ -896,15 +942,15 @@
           3
         ],
         [
+          "新兴行业",
+          3
+        ],
+        [
           "气候适应",
           3
         ],
         [
           "污染防治",
-          3
-        ],
-        [
-          "碳与排放",
           3
         ],
         [
@@ -920,8 +966,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.10.30—11.29",
-      "copy": "过去30天词频基于 54 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.10.31—11.30",
+      "copy": "过去30天词频基于 55 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -933,7 +979,7 @@
         ],
         [
           "政策监管",
-          8
+          7
         ],
         [
           "能源转型",
@@ -949,7 +995,7 @@
         ],
         [
           "气候风险",
-          4
+          5
         ],
         [
           "电力系统",
@@ -960,7 +1006,7 @@
           4
         ],
         [
-          "新兴行业",
+          "可再生能源",
           4
         ],
         [
@@ -968,19 +1014,19 @@
           4
         ],
         [
-          "可再生能源",
+          "新兴行业",
           4
         ],
         [
           "高排放行业",
+          4
+        ],
+        [
+          "水资源",
           3
         ],
         [
           "企业出海",
-          3
-        ],
-        [
-          "水资源",
           3
         ],
         [
@@ -989,10 +1035,6 @@
         ],
         [
           "气候适应",
-          3
-        ],
-        [
-          "能源效率",
           3
         ],
         [
@@ -1009,6 +1051,10 @@
         ],
         [
           "聚变能源",
+          3
+        ],
+        [
+          "能源效率",
           3
         ],
         [
@@ -1250,12 +1296,12 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 9
+      "items": 15
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 57
+      "items": 55
     },
     {
       "source": "Crossref",
