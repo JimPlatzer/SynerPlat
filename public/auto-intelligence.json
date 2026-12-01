@@ -1,8 +1,77 @@
 {
-  "updatedAt": "2026-11-30T08:30:17.578Z",
-  "weekRange": "2026.11.23—11.30",
-  "monthLabel": "2026年11月",
+  "updatedAt": "2026-12-01T00:38:46.873Z",
+  "weekRange": "2026.11.24—12.01",
+  "monthLabel": "2026年12月",
   "stories": [
+    {
+      "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
+      "summary": "The latest report by the EA’s Chief Regulator shows waste, agricultural pollution and landfill-related incidents are all significantly down",
+      "score": 8,
+      "publishedDate": "2026.12.01",
+      "eventDate": "2026.12.01",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
+      "tags": [
+        "政策法规"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-tens-of-thousands-of-clean-energy-roles-for-b",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Tens of thousands of clean energy roles for British NEETs",
+      "summary": "Government and industry join forces to help young people into work following Milburn Review",
+      "score": 6,
+      "publishedDate": "2026.11.30",
+      "eventDate": "2026.11.30",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+      "tags": [
+        "政策法规"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-nda-supply-chain-awards-2027-now-open-for-ent",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "NDA Supply Chain Awards 2027 now open for entry",
+      "summary": "Nominations now being accepted for the NDA 2027 Supply Chain awards",
+      "score": 6,
+      "publishedDate": "2026.11.30",
+      "eventDate": "2026.11.30",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/nda-supply-chain-awards-2027-now-open-for-entry",
+      "tags": [
+        "供应链与出海",
+        "政策法规"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-anglian-water-fined-600000-for-norfolk-pollut",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Anglian Water fined £600,000 for Norfolk pollution",
+      "summary": "Sewage overwhelmed river - 4,000 fish died",
+      "score": 6,
+      "publishedDate": "2026.11.30",
+      "eventDate": "2026.11.30",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
+      "tags": [
+        "政策法规"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05082-9",
       "sector": "企业出海",
@@ -105,6 +174,25 @@
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1093-oxfclm-kgag017",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Corporate Criminal Liability in Renewable Energy Value Chains: Attribution, Supply-Chain Culpability, and Energy Justice",
+      "summary": "Abstract The transition to renewable energy is essential to decarbonisation, yet the value chains that make it possible (critical-mineral extraction, component manufacturing, project finance, and market representation) are increasingly linked to serious corporate harms, from forced labour and Indigenous dispossession to greenwashing and green-finance fraud.…",
+      "score": 7,
+      "publishedDate": "2026.11.30",
+      "eventDate": "2026.11.30",
+      "dateNote": "论文发表",
+      "source": "Oxford University Press (OUP)",
+      "url": "https://doi.org/10.1093/oxfclm/kgag017",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "doi-10-1007-s43937-026-00227-3",
       "sector": "新能源",
@@ -270,21 +358,22 @@
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2611-30423v1",
-      "sector": "高排放行业",
+      "id": "doi-10-1016-j-erss-2026-105084",
+      "sector": "新能源",
       "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Automated Call for Action: RAG-Based Environmental Law Enforcement Screening System",
-      "summary": "Environmental law inspectors face a structural issue in identifying potential violations from data: they often do not have the capacity to deal with large volume of data present in the emission events. This paper examines to what extent an LLM-based system can support evidence assembly and permit-based screening of such events, using the coke plants of a ste…",
-      "score": 6,
-      "publishedDate": "2026.11.23",
-      "eventDate": "2026.11.23",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.30423v1",
+      "event": "学术研究",
+      "title": "Incorporating just energy transition principles in national climate and energy policies: A comparison of Southeast Asian climate laggards and European climate leaders",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.01",
+      "eventDate": "2026.12.01",
+      "dateNote": "论文发表",
+      "source": "Elsevier BV",
+      "url": "https://doi.org/10.1016/j.erss.2026.105084",
       "tags": [
+        "能源转型",
         "气候与碳",
-        "预印本·非同行评审"
+        "同行评审状态待核"
       ]
     },
     {
@@ -308,6 +397,62 @@
     }
   ],
   "keywordEvents": [
+    {
+      "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
+      "date": "2026-12-01",
+      "terms": [
+        "高排放行业",
+        "政策监管",
+        "污染防治"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-erss-2026-105084",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "能源转型"
+      ]
+    },
+    {
+      "id": "doi-10-1093-oxfclm-kgag017",
+      "date": "2026-11-30",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "碳与排放",
+        "绿色金融"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-tens-of-thousands-of-clean-energy-roles-for-b",
+      "date": "2026-11-30",
+      "terms": [
+        "新能源",
+        "政策监管",
+        "能源转型"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-nda-supply-chain-awards-2027-now-open-for-ent",
+      "date": "2026-11-30",
+      "terms": [
+        "企业出海",
+        "政策监管",
+        "供应链与出海"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-anglian-water-fined-600000-for-norfolk-pollut",
+      "date": "2026-11-30",
+      "terms": [
+        "高排放行业",
+        "政策监管",
+        "污染防治",
+        "水资源"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05082-9",
       "date": "2026-11-29",
@@ -837,8 +982,20 @@
   "sectorInsights": [
     [
       "企业出海",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
+      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      2,
+      "→"
+    ],
+    [
+      "新能源",
+      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      2,
+      "→"
+    ],
+    [
+      "高排放行业",
+      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      2,
       "→"
     ],
     [
@@ -852,37 +1009,17 @@
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
-    ],
-    [
-      "新能源",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
-    ],
-    [
-      "自然与林业",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
     ]
   ],
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、区域环境治理、新兴行业构成过去七日的主要行业信号",
-      "range": "2026.11.23—11.30",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海、新能源、高排放行业构成过去七日的主要行业信号",
+      "range": "2026.11.24—12.01",
+      "copy": "过去7天当前保留 9 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "工作论文",
-          10
-        ],
-        [
           "新能源",
-          10
-        ],
-        [
-          "气候风险",
           10
         ],
         [
@@ -891,15 +1028,23 @@
         ],
         [
           "政策监管",
+          9
+        ],
+        [
+          "气候风险",
           8
+        ],
+        [
+          "工作论文",
+          7
         ],
         [
           "电力系统",
-          8
+          6
         ],
         [
           "高排放行业",
-          7
+          6
         ],
         [
           "供应链与出海",
@@ -914,15 +1059,7 @@
           5
         ],
         [
-          "自然与生物多样性",
-          5
-        ],
-        [
-          "人工智能",
-          4
-        ],
-        [
-          "碳与排放",
+          "污染防治",
           4
         ],
         [
@@ -930,8 +1067,20 @@
           4
         ],
         [
+          "自然与生物多样性",
+          4
+        ],
+        [
+          "人工智能",
+          4
+        ],
+        [
           "企业出海",
-          3
+          4
+        ],
+        [
+          "碳与排放",
+          4
         ],
         [
           "区域环境治理",
@@ -950,10 +1099,6 @@
           3
         ],
         [
-          "污染防治",
-          3
-        ],
-        [
           "聚变能源",
           3
         ],
@@ -966,8 +1111,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.10.31—11.30",
-      "copy": "过去30天词频基于 55 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.01—12.01",
+      "copy": "过去30天词频基于 61 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -975,19 +1120,19 @@
         ],
         [
           "新能源",
-          8
+          9
         ],
         [
           "政策监管",
-          7
+          8
         ],
         [
           "能源转型",
-          7
+          8
         ],
         [
           "碳与排放",
-          5
+          6
         ],
         [
           "绿色金融",
@@ -1010,6 +1155,10 @@
           4
         ],
         [
+          "高排放行业",
+          4
+        ],
+        [
           "供应链与出海",
           4
         ],
@@ -1018,15 +1167,15 @@
           4
         ],
         [
-          "高排放行业",
+          "水资源",
           4
         ],
         [
-          "水资源",
+          "企业出海",
           3
         ],
         [
-          "企业出海",
+          "污染防治",
           3
         ],
         [
@@ -1043,10 +1192,6 @@
         ],
         [
           "气候披露",
-          3
-        ],
-        [
-          "污染防治",
           3
         ],
         [
@@ -1073,6 +1218,15 @@
     }
   },
   "monthlyHighlights": [
+    {
+      "date": "12.01",
+      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
+      "summary": "The latest report by the EA’s Chief Regulator shows waste, agricultural pollution and landfill-related incidents are all significantly down",
+      "sector": "高排放行业",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
+      "score": 8
+    },
     {
       "date": "11.29",
       "title": "Corporate climate risk attention improves ESG performance through transparency, media oversight, and green innovation with supply chain spillovers",
@@ -1243,15 +1397,6 @@
       "source": "Frontiers Media SA",
       "url": "https://doi.org/10.3389/frsus.2026.1927379",
       "score": 8
-    },
-    {
-      "date": "10.16",
-      "title": "A global machine learning framework for classifying national CO2 emission levels: responsible and explainable artificial intelligence for sustainable climate governance",
-      "summary": "We investigate whether trade openness, governance, environmental taxation and selected macroeconomic indicators can classify the contemporaneous CO2 emission level of countries observed over 2000 to 2023, using data from the World Development Indicators and the OECD. CO2 emissions per capita are divided into three ordinal levels, low, medium and high, using…",
-      "sector": "人工智能",
-      "source": "Frontiers Media SA",
-      "url": "https://doi.org/10.3389/frai.2026.1943572",
-      "score": 8
     }
   ],
   "annualHighlights": [
@@ -1296,17 +1441,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 55
+      "items": 57
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 27
+      "items": 35
     },
     {
       "source": "arXiv",
@@ -1314,7 +1459,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 8,
+  "verifiedCandidateCount": 12,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,

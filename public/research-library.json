@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-30T08:30:17.578Z",
+  "updatedAt": "2026-12-01T00:38:46.873Z",
   "items": [
+    {
+      "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
+      "type": "政策法规",
+      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
+      "publisher": "UK Government",
+      "date": "2026-12-01",
+      "publishedDate": "2026-12-01",
+      "eventDate": "2026-12-01",
+      "dateNote": "发布",
+      "sector": "高排放行业",
+      "tags": [
+        "政策法规"
+      ],
+      "summary": "The latest report by the EA’s Chief Regulator shows waste, agricultural pollution and landfill-related incidents are all significantly down",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
+      "featured": false
+    },
+    {
+      "id": "doi-10-1093-oxfclm-kgag017",
+      "type": "学术论文",
+      "title": "Corporate Criminal Liability in Renewable Energy Value Chains: Attribution, Supply-Chain Culpability, and Energy Justice",
+      "publisher": "Oxford University Press (OUP)",
+      "date": "2026-11-30",
+      "publishedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "dateNote": "论文发表",
+      "sector": "新能源",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "同行评审状态待核"
+      ],
+      "summary": "Abstract The transition to renewable energy is essential to decarbonisation, yet the value chains that make it possible (critical-mineral extraction, component manufacturing, project finance, and market representation) are increasingly linked to serious corporate harms, from forced labour and Indigenous dispossession to greenwashing and green-finance fraud.…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://doi.org/10.1093/oxfclm/kgag017",
+      "featured": false
+    },
     {
       "id": "doi-10-1007-s43937-026-00227-3",
       "type": "学术论文",
