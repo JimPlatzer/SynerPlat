@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T16:10:58.834Z",
-  "weekRange": "2026.11.24—12.01",
+  "updatedAt": "2026-12-02T21:39:33.336Z",
+  "weekRange": "2026.11.25—12.02",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -151,29 +151,64 @@
         "生态修复",
         "政策实施进展"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-gad-actuary-contributes-to-research-on-ocean-",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "行业报告发布",
-      "title": "GAD actuary contributes to research on ocean health risks",
-      "summary": "英国政府精算部的精算师参与《Ocean Maelstrom: navigating the climate storm》报告，报告提出“Ocean Solvency”框架，并以情景方式分析海洋变暖、洋流变化、珊瑚礁衰退、渔业压力和海平面上升等风险如何交织。作者讨论海洋健康变化对食品系统、供应链、通胀、金融市场与养老金的潜在影响；这是一份思想领导报告，而非同行评审论文。",
-      "score": 7,
-      "publishedDate": "2026.11.24",
-      "eventDate": "2026.11.24",
-      "dateNote": "发布",
-      "source": "GOV.UK / Institute and Faculty of Actuaries, The Ocean Race, University of Exeter",
-      "url": "https://www.gov.uk/government/news/gad-actuary-contributes-to-research-on-ocean-health-risks",
-      "tags": [
-        "气候风险",
-        "自然与生物多样性",
-        "绿色金融",
-        "行业报告"
-      ]
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-3389-fpsyg-2026-2023573",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Conversational artificial intelligence as a potential recipient of self-disclosure in astronaut wellbeing monitoring",
+      "summary": "Future Mars missions will limit synchronous communication between the crew and Earth, including Private Psychological Conferences used for health monitoring and support. Passive sensors, questionnaires, and tests can be used despite communication delays, but they do not reproduce an interaction with another person. This perspective proposes considering an on…",
+      "score": 7,
+      "publishedDate": "2026.12.02",
+      "eventDate": "2026.12.02",
+      "dateNote": "论文发表",
+      "source": "Frontiers Media SA",
+      "url": "https://doi.org/10.3389/fpsyg.2026.2023573",
+      "tags": [
+        "人工智能",
+        "披露监管",
+        "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-01972v1",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Electrical and optical properties of hydrothermally-reduced graphene oxide",
+      "summary": "Reducing graphene oxide (GO) without toxic chemicals is a goal for sustainable production of conductive carbon materials. We report a comparative study of hydrothermal reduction of GO in water and aqueous ammonia solution (GO-NH4OH). Reduction was examined at temperatures of 25-200 $^\\circ$C, yielding reduced GO with O/C ratios of 0.14 in water and 0.13 in a…",
+      "score": 7,
+      "publishedDate": "2026.12.01",
+      "eventDate": "2026.12.01",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.01972v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-01549v1",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid",
+      "summary": "Biomass-derived carbon dots (CDs) are promising nanomaterials for optical, biotechnological, and agricultural applications because of their tunable photoluminescence and potential biological compatibility. In this study, CDs were synthesized from industrial orange by product through a microwave assisted route under three conditions: without an additional aci…",
+      "score": 7,
+      "publishedDate": "2026.12.01",
+      "eventDate": "2026.12.01",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.01549v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
     {
       "id": "doi-10-1093-oxfclm-kgag017",
       "sector": "新能源",
@@ -246,24 +281,6 @@
       "tags": [
         "能源转型",
         "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-41053v1",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "A Multi-Layer Reference-Free Completeness Framework for Retrieval Tuning in ESG KPI Extraction",
-      "summary": "Retrieval-augmented generation (RAG) systems for ESG KPI extraction depend strongly on retrieval settings such as chunk size and retrieval depth, but selecting these settings is difficult when ground-truth answers are unavailable at scale. This paper studies retrieval tuning in an extractive ESG RAG pipeline using a reference-free evaluation framework based…",
-      "score": 6,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.41053v1",
-      "tags": [
-        "披露监管",
-        "预印本·非同行评审"
       ]
     },
     {
@@ -356,45 +373,25 @@
         "能源转型",
         "预印本·非同行评审"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-32948v1",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Beyond Expected Value: PPO with Distributional Critics for Systematic Conservation Planning",
-      "summary": "Systematic conservation planning must allocate limited protection budgets sequentially under ecological and climatic uncertainty. Static tools cannot adapt as conditions change, and policies optimised only for expected outcomes can fail on the worst-case trajectories climate change makes increasingly likely. CAPTAIN was the first framework to cast this as se…",
-      "score": 6,
-      "publishedDate": "2026.11.24",
-      "eventDate": "2026.11.24",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.32948v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-32505v1",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals",
-      "summary": "This study integrates satellite remote sensing, groundwater monitoring, and machine learning to map leached-metal-associated hazards at four coal combustion residual (CCR) sites in Virginia, USA. Constituent-specific groundwater concentrations were expressed as Hazard Quotients (HQ) and combined into a composite Hazard Index (HI). Predictors included Sentine…",
-      "score": 6,
-      "publishedDate": "2026.11.24",
-      "eventDate": "2026.11.24",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.32505v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-3389-fpsyg-2026-2023573",
+      "date": "2026-12-02",
+      "terms": [
+        "人工智能",
+        "政策监管",
+        "气候披露"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44282-026-00674-2",
+      "date": "2026-12-02",
+      "terms": [
+        "人工智能"
+      ]
+    },
     {
       "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
       "date": "2026-12-01",
@@ -402,6 +399,25 @@
         "高排放行业",
         "政策监管",
         "污染防治"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-01972v1",
+      "date": "2026-12-01",
+      "terms": [
+        "高排放行业",
+        "碳与排放",
+        "水资源",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-01549v1",
+      "date": "2026-12-01",
+      "terms": [
+        "高排放行业",
+        "碳与排放",
+        "工作论文"
       ]
     },
     {
@@ -418,22 +434,6 @@
       "terms": [
         "新能源",
         "能源转型"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05506-6",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "可再生能源"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-energy-2026-143373",
-      "date": "2026-12-01",
-      "terms": [
-        "人工智能",
-        "能源效率"
       ]
     },
     {
@@ -473,16 +473,6 @@
         "政策监管",
         "污染防治",
         "水资源"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-41053v1",
-      "date": "2026-11-30",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "气候披露",
-        "工作论文"
       ]
     },
     {
@@ -607,18 +597,6 @@
         "区域环境治理",
         "政策监管",
         "污染防治"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-gad-actuary-contributes-to-research-on-ocean-",
-      "date": "2026-11-24",
-      "terms": [
-        "新兴行业",
-        "政策监管",
-        "气候风险",
-        "供应链与出海",
-        "自然与生物多样性",
-        "绿色金融"
       ]
     },
     {
@@ -1034,7 +1012,7 @@
       "→"
     ],
     [
-      "新兴行业",
+      "自然与林业",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -1044,8 +1022,8 @@
     "week": {
       "label": "过去一周总结",
       "title": "企业出海、新能源、高排放行业构成过去七日的主要行业信号",
-      "range": "2026.11.24—12.01",
-      "copy": "过去7天当前保留 9 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.11.25—12.02",
+      "copy": "过去7天当前保留 8 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "政策监管",
@@ -1057,22 +1035,18 @@
         ],
         [
           "能源转型",
-          9
+          10
         ],
         [
           "工作论文",
           8
         ],
         [
-          "气候风险",
-          7
-        ],
-        [
           "高排放行业",
           7
         ],
         [
-          "可再生能源",
+          "人工智能",
           6
         ],
         [
@@ -1080,15 +1054,23 @@
           6
         ],
         [
-          "人工智能",
-          5
-        ],
-        [
-          "供应链与出海",
-          5
+          "可再生能源",
+          6
         ],
         [
           "水资源",
+          6
+        ],
+        [
+          "碳与排放",
+          6
+        ],
+        [
+          "气候风险",
+          5
+        ],
+        [
+          "污染防治",
           5
         ],
         [
@@ -1096,19 +1078,7 @@
           4
         ],
         [
-          "污染防治",
-          4
-        ],
-        [
-          "绿色金融",
-          4
-        ],
-        [
-          "自然与生物多样性",
-          4
-        ],
-        [
-          "碳与排放",
+          "供应链与出海",
           4
         ],
         [
@@ -1120,10 +1090,6 @@
           3
         ],
         [
-          "新兴行业",
-          3
-        ],
-        [
           "气候披露",
           3
         ],
@@ -1132,11 +1098,15 @@
           3
         ],
         [
-          "能源效率",
+          "绿色金融",
           3
         ],
         [
           "自然与林业",
+          3
+        ],
+        [
+          "自然与生物多样性",
           3
         ]
       ]
@@ -1144,7 +1114,7 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.01—12.01",
+      "range": "2026.11.02—12.02",
       "copy": "过去30天词频基于 65 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
@@ -1153,7 +1123,7 @@
         ],
         [
           "新能源",
-          9
+          8
         ],
         [
           "政策监管",
@@ -1168,12 +1138,20 @@
           6
         ],
         [
+          "人工智能",
+          5
+        ],
+        [
           "绿色金融",
           5
         ],
         [
-          "人工智能",
+          "高排放行业",
           5
+        ],
+        [
+          "电力系统",
+          4
         ],
         [
           "可再生能源",
@@ -1184,35 +1162,23 @@
           4
         ],
         [
-          "电力系统",
-          4
-        ],
-        [
-          "高排放行业",
-          4
-        ],
-        [
-          "供应链与出海",
-          4
-        ],
-        [
-          "企业出海",
-          4
-        ],
-        [
-          "新兴行业",
-          4
-        ],
-        [
           "水资源",
           4
         ],
         [
-          "污染防治",
+          "供应链与出海",
           3
         ],
         [
-          "自然与生物多样性",
+          "企业出海",
+          3
+        ],
+        [
+          "新兴行业",
+          3
+        ],
+        [
+          "污染防治",
           3
         ],
         [
@@ -1224,12 +1190,16 @@
           3
         ],
         [
-          "能源效率",
+          "自然与生物多样性",
           3
         ],
         [
           "数据中心",
-          3
+          2
+        ],
+        [
+          "能源效率",
+          2
         ],
         [
           "区域环境治理",
@@ -1474,17 +1444,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 14
+      "items": 13
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 58
+      "items": 59
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 37
+      "items": 39
     },
     {
       "source": "arXiv",
@@ -1492,7 +1462,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 15,
+  "verifiedCandidateCount": 14,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
