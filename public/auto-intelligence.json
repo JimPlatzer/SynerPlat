@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T21:39:33.336Z",
-  "weekRange": "2026.11.25—12.02",
+  "updatedAt": "2026-12-04T01:09:26.443Z",
+  "weekRange": "2026.11.27—12.04",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -90,70 +90,46 @@
         "供应链与出海",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-rpc-statement-impact-of-energy-independence-b",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "监管影响评估",
-      "title": "英国监管政策委员会对《能源独立法案》影响评估给出红色评级",
-      "summary": "英国监管政策委员会（RPC）公布对《能源独立法案》影响评估的审查意见，并称其于11月23日给予整体影响评估“红色”评级，认为支撑监管必要性的证据与分析不适合目的。该意见针对影响评估材料质量，不是对法案政策本身的否定；RPC说明两项评估曾误用版本，其具体评级未列入本次公开版本，部门可能重新提交评估。",
-      "score": 8,
-      "publishedDate": "2026.11.26",
-      "eventDate": "2026.11.23",
-      "dateNote": "RPC意见于2026-11-26发布；正文称“红色”评级于2026-11-23作出。评级针对证据与分析，不代表对法案政策的评判。",
-      "source": "UK Regulatory Policy Committee",
-      "url": "https://www.gov.uk/government/publications/rpc-opinion-energy-independence-bill",
-      "tags": [
-        "政策监管",
-        "能源转型",
-        "监管影响评估",
-        "证据审查"
-      ]
-    },
-    {
-      "id": "govuk-trees-action-plan-england-2026-2030",
-      "sector": "自然与林业",
-      "relevance": "直接 ESG",
-      "event": "政策与实施计划",
-      "title": "英格兰发布2026—2030年树木行动计划",
-      "summary": "英格兰环境、食品与乡村事务部发布覆盖2026—2030年的国家行动计划，围绕社区参与、林业经济、树木保护与恢复、林地扩展和知识建设提出行动。计划提出新设3座国家森林，并设立社区树木基金，计划在林地之外最多种植50万棵树；同时提出到2040年将处于可持续管理状态的林地比例从56%提高至65%—70%。这是政策计划，不等同于新立法或强制性规则。",
-      "score": 8,
-      "publishedDate": "2026.11.26",
-      "eventDate": "2026.11.26",
-      "dateNote": "政策文件发布日期：2026-11-26；计划实施期为2026—2030年。",
-      "source": "Department for Environment, Food & Rural Affairs (Defra)",
-      "url": "https://www.gov.uk/government/publications/trees-action-plan-for-england-2026-to-2030/trees-action-plan-for-england-2026-to-2030-html-version",
-      "tags": [
-        "自然与生物多样性",
-        "气候适应",
-        "土地利用",
-        "林业政策"
-      ]
-    },
-    {
-      "id": "mee-jingjinji-beautiful-china-pilot-progress-meeting-2026-11-25",
-      "sector": "区域环境治理",
-      "relevance": "直接 ESG",
-      "event": "政策实施进展",
-      "title": "生态环境部召开京津冀美丽中国先行区建设工作推进会",
-      "summary": "生态环境部于11月25日发布消息称，京津冀美丽中国先行区建设工作推进会近日在北京召开。会议要求三地加强区域协作，协同提升生态环境治理与绿色转型，建设减污降碳协同和生态修复示范区；会上还交流了科技赋能与生态环境智能感知网络建设。通报属于推进部署和进展信号，未公布新的标准或具有约束力的政策措施。",
-      "score": 6,
-      "publishedDate": "2026.11.25",
-      "eventDate": "",
-      "dateNote": "发布日期为2026-11-25；原文仅称会议“近日”召开，未披露具体会议日期。",
-      "source": "中华人民共和国生态环境部",
-      "url": "https://www.mee.gov.cn/xxgk/hjyw/202611/t20261125_1187316.shtml",
-      "tags": [
-        "区域协同",
-        "污染防治",
-        "减污降碳",
-        "生态修复",
-        "政策实施进展"
-      ]
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1007-s43621-026-05451-4",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Rethinking the link between ESG disclosure and external investment in environmental innovation",
+      "summary": "Abstract Despite increasing investor and business interest in environmental innovation, there is a lack of empirical research on the relationship between ESG disclosure and investment decisions specifically directed toward environmental innovation. We identified six main approaches based on different aspects of investment in environmental innovation and ESG…",
+      "score": 7,
+      "publishedDate": "2026.12.03",
+      "eventDate": "2026.12.03",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05451-4",
+      "tags": [
+        "披露监管",
+        "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05557-9",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "From marketing efficiency to net sustainability value in the age of artificial intelligence",
+      "summary": "Abstract Artificial intelligence (AI) is increasingly embedded in marketing, but its sustainability value remains difficult to assess because evidence spans efficiency, consumer behaviour, communication, governance, labour, and infrastructure. This structured integrative review asks when AI-enabled marketing can be interpreted as creating net sustainability…",
+      "score": 7,
+      "publishedDate": "2026.12.03",
+      "eventDate": "2026.12.03",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05557-9",
+      "tags": [
+        "人工智能",
+        "供应链与出海",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "doi-10-3389-fpsyg-2026-2023573",
       "sector": "人工智能",
@@ -284,6 +260,44 @@
       ]
     },
     {
+      "id": "arxiv-arxiv-org-abs-2612-03842v1",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research",
+      "summary": "Studies of how indoor environments affect occupants combine cognitive tasks and questionnaires with environmental and physiological measurements, in climate chambers as well as in field laboratories and offices. General-purpose experiment software can implement each part of such a session, but the session-level logic must be programmed anew for every study:…",
+      "score": 6,
+      "publishedDate": "2026.12.02",
+      "eventDate": "2026.12.02",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.03842v1",
+      "tags": [
+        "气候与碳",
+        "供应链与出海",
+        "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-03535v1",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "工作论文",
+      "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
+      "summary": "Digital twins (DTs) enable pre-deployment validation of ubiquitous artificial intelligence in sustainable sixth-generation networks. Radio access network (RAN) DTs capture traffic dynamics, protocol operations, and radio conditions to evaluate resource-management and quality-of-service policies without service disruption. However, task-oriented RAN DTs face…",
+      "score": 6,
+      "publishedDate": "2026.12.02",
+      "eventDate": "2026.12.02",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.03535v1",
+      "tags": [
+        "人工智能",
+        "供应链与出海",
+        "预印本·非同行评审"
+      ]
+    },
+    {
       "id": "arxiv-arxiv-org-abs-2611-40849v1",
       "sector": "高排放行业",
       "relevance": "直接 ESG",
@@ -300,82 +314,28 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-37478v1",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "A Scopus-Based Scoping Review of Semantic Web Technologies for Transport Decarbonisation",
-      "summary": "Transport is a core component of modern economies, producing approximately $6.9 trillion of global GDP. However, it also contributes a fifth of total global greenhouse gas emissions. Decarbonising transport is therefore crucial and urgent for meeting climate change goals, yet progress towards these targets is frustrated by fragmented data, heterogeneous syst…",
-      "score": 6,
-      "publishedDate": "2026.11.27",
-      "eventDate": "2026.11.27",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.37478v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-37476v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "A mathematical theory and governed graph architecture for composable Earth and ecosystem modeling",
-      "summary": "Projecting coupled biosphere feedbacks under climate change requires models that couple radiation, soil water, plant physiology and atmospheric chemistry from leaves to planetary grids. Contemporary ecosystem and Earth system codes join these processes through informal conventions: interfaces inspect unit strings alone, spatial aggregation relies on conserve…",
-      "score": 6,
-      "publishedDate": "2026.11.27",
-      "eventDate": "2026.11.27",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.37476v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-34272v1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "工作论文",
-      "title": "Data Centers: The Error of Generalizing Environmental and Socioeconomic Impacts. The Need for a Contextualized Assessment of Computing Infrastructure in Brazil and Worldwide",
-      "summary": "The rapid expansion of artificial intelligence and cloud computing has intensified debates about the environmental and socioeconomic impacts of data centers, including electricity and water consumption, noise, land use, and employment. A recurring methodological problem in these debates is the use of global data, or of evidence produced in a particular count…",
-      "score": 6,
-      "publishedDate": "2026.11.25",
-      "eventDate": "2026.11.25",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.34272v1",
-      "tags": [
-        "人工智能",
-        "能源转型",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-34236v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Passivity Shaping over Frequency Bands: A Differentiable Optimization Approach",
-      "summary": "The energy transition replaces traditional inertial synchronous machines with power electronic converters, introducing new grid stability challenges. Passivity provides a compositional input-output framework for assessing stability in interconnected grid subsystems, yet tuning controllers for this property over specific frequency ranges - a practical require…",
-      "score": 6,
-      "publishedDate": "2026.11.25",
-      "eventDate": "2026.11.25",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.34236v1",
-      "tags": [
-        "能源转型",
-        "预印本·非同行评审"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s43621-026-05451-4",
+      "date": "2026-12-03",
+      "terms": [
+        "企业出海",
+        "政策监管",
+        "气候披露",
+        "绿色金融"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05557-9",
+      "date": "2026-12-03",
+      "terms": [
+        "人工智能",
+        "能源效率",
+        "供应链与出海"
+      ]
+    },
     {
       "id": "doi-10-3389-fpsyg-2026-2023573",
       "date": "2026-12-02",
@@ -383,6 +343,25 @@
         "人工智能",
         "政策监管",
         "气候披露"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-03842v1",
+      "date": "2026-12-02",
+      "terms": [
+        "企业出海",
+        "供应链与出海",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-03535v1",
+      "date": "2026-12-02",
+      "terms": [
+        "人工智能",
+        "数字化与数据",
+        "供应链与出海",
+        "工作论文"
       ]
     },
     {
@@ -429,11 +408,29 @@
       ]
     },
     {
-      "id": "doi-10-1016-j-erss-2026-105084",
+      "id": "doi-10-1007-s43621-026-05506-6",
       "date": "2026-12-01",
       "terms": [
         "新能源",
-        "能源转型"
+        "可再生能源"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-energy-2026-143373",
+      "date": "2026-12-01",
+      "terms": [
+        "人工智能",
+        "能源效率"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-ecmx-2026-102505",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "碳与排放"
       ]
     },
     {
@@ -541,22 +538,24 @@
       ]
     },
     {
+      "id": "doi-10-3389-frai-2026-1984267",
+      "date": "2026-11-27",
+      "terms": [
+        "新能源",
+        "聚变能源",
+        "可再生能源",
+        "气候风险"
+      ]
+    },
+    {
       "id": "govuk-trees-action-plan-england-2026-2030",
       "date": "2026-11-26",
       "terms": [
         "自然与林业",
         "政策监管",
+        "供应链与出海",
         "自然与生物多样性",
         "气候适应"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-rpc-statement-impact-of-energy-independence-b",
-      "date": "2026-11-26",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "能源转型"
       ]
     },
     {
@@ -597,6 +596,14 @@
         "区域环境治理",
         "政策监管",
         "污染防治"
+      ]
+    },
+    {
+      "id": "period-www-mee-gov-cn-xxgk-hjyw-202611-t20261125-1187316-shtml",
+      "date": "2026-11-25",
+      "terms": [
+        "区域环境治理",
+        "政策监管"
       ]
     },
     {
@@ -946,55 +953,11 @@
         "气候风险",
         "工作论文"
       ]
-    },
-    {
-      "id": "fr-2026-22443",
-      "date": "2026-11-03",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "能源转型"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-supply-chain-adjudicator-urges-farmers-to-spe",
-      "date": "2026-11-03",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "供应链与出海"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-uk-helps-pakistani-climate-businesses-seek-us",
-      "date": "2026-11-02",
-      "terms": [
-        "绿色金融",
-        "政策监管"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-02889v1",
-      "date": "2026-11-02",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "碳与排放",
-        "气候披露",
-        "供应链与出海",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
     [
       "企业出海",
-      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      2,
-      "→"
-    ],
-    [
-      "新能源",
       "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       2,
       "→"
@@ -1006,13 +969,7 @@
       "→"
     ],
     [
-      "区域环境治理",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
-    ],
-    [
-      "自然与林业",
+      "新能源",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -1021,92 +978,84 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、新能源、高排放行业构成过去七日的主要行业信号",
-      "range": "2026.11.25—12.02",
-      "copy": "过去7天当前保留 8 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海、高排放行业、新能源构成过去七日的主要行业信号",
+      "range": "2026.11.27—12.04",
+      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
-        [
-          "政策监管",
-          10
-        ],
         [
           "新能源",
           10
         ],
         [
-          "能源转型",
-          10
+          "人工智能",
+          9
+        ],
+        [
+          "可再生能源",
+          9
         ],
         [
           "工作论文",
+          9
+        ],
+        [
+          "政策监管",
           8
         ],
         [
           "高排放行业",
+          8
+        ],
+        [
+          "供应链与出海",
           7
         ],
         [
-          "人工智能",
-          6
-        ],
-        [
-          "电力系统",
-          6
-        ],
-        [
-          "可再生能源",
-          6
-        ],
-        [
-          "水资源",
-          6
-        ],
-        [
           "碳与排放",
+          7
+        ],
+        [
+          "能源转型",
+          7
+        ],
+        [
+          "企业出海",
           6
         ],
         [
           "气候风险",
+          6
+        ],
+        [
+          "水资源",
           5
         ],
         [
-          "污染防治",
+          "电力系统",
           5
-        ],
-        [
-          "企业出海",
-          4
-        ],
-        [
-          "供应链与出海",
-          4
-        ],
-        [
-          "区域环境治理",
-          3
-        ],
-        [
-          "数据中心",
-          3
         ],
         [
           "气候披露",
-          3
+          4
         ],
         [
-          "气候适应",
-          3
+          "污染防治",
+          4
         ],
         [
           "绿色金融",
+          4
+        ],
+        [
+          "能源效率",
+          4
+        ],
+        [
+          "数字化与数据",
           3
         ],
         [
-          "自然与林业",
-          3
-        ],
-        [
-          "自然与生物多样性",
+          "聚变能源",
           3
         ]
       ]
@@ -1114,8 +1063,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.02—12.02",
-      "copy": "过去30天词频基于 65 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.04—12.04",
+      "copy": "过去30天词频基于 68 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1127,11 +1076,11 @@
         ],
         [
           "政策监管",
-          8
+          7
         ],
         [
           "能源转型",
-          7
+          6
         ],
         [
           "碳与排放",
@@ -1139,6 +1088,10 @@
         ],
         [
           "人工智能",
+          5
+        ],
+        [
+          "可再生能源",
           5
         ],
         [
@@ -1150,24 +1103,20 @@
           5
         ],
         [
+          "气候风险",
+          4
+        ],
+        [
           "电力系统",
           4
         ],
         [
-          "可再生能源",
-          4
-        ],
-        [
-          "气候风险",
+          "供应链与出海",
           4
         ],
         [
           "水资源",
           4
-        ],
-        [
-          "供应链与出海",
-          3
         ],
         [
           "企业出海",
@@ -1182,6 +1131,10 @@
           3
         ],
         [
+          "能源效率",
+          3
+        ],
+        [
           "气候披露",
           3
         ],
@@ -1194,19 +1147,19 @@
           3
         ],
         [
-          "数据中心",
-          2
-        ],
-        [
-          "能源效率",
-          2
-        ],
-        [
           "区域环境治理",
           2
         ],
         [
+          "数据中心",
+          2
+        ],
+        [
           "聚变能源",
+          2
+        ],
+        [
+          "数字化与数据",
           2
         ],
         [
@@ -1444,17 +1397,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 13
+      "items": 26
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 59
+      "items": 54
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 39
+      "items": 48
     },
     {
       "source": "arXiv",
@@ -1462,7 +1415,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 14,
+  "verifiedCandidateCount": 18,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,

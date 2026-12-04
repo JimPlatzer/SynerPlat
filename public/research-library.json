@@ -1,6 +1,85 @@
 {
-  "updatedAt": "2026-12-02T21:39:33.336Z",
+  "updatedAt": "2026-12-04T01:09:26.443Z",
   "items": [
+    {
+      "id": "doi-10-1007-s43621-026-05451-4",
+      "type": "学术论文",
+      "title": "Rethinking the link between ESG disclosure and external investment in environmental innovation",
+      "publisher": "Springer Science and Business Media LLC",
+      "date": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "dateNote": "论文发表",
+      "sector": "企业出海",
+      "tags": [
+        "披露监管",
+        "同行评审状态待核"
+      ],
+      "summary": "Abstract Despite increasing investor and business interest in environmental innovation, there is a lack of empirical research on the relationship between ESG disclosure and investment decisions specifically directed toward environmental innovation. We identified six main approaches based on different aspects of investment in environmental innovation and ESG…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://doi.org/10.1007/s43621-026-05451-4",
+      "featured": false
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05557-9",
+      "type": "学术论文",
+      "title": "From marketing efficiency to net sustainability value in the age of artificial intelligence",
+      "publisher": "Springer Science and Business Media LLC",
+      "date": "2026-12-03",
+      "publishedDate": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "dateNote": "论文发表",
+      "sector": "人工智能",
+      "tags": [
+        "人工智能",
+        "供应链与出海",
+        "同行评审状态待核"
+      ],
+      "summary": "Abstract Artificial intelligence (AI) is increasingly embedded in marketing, but its sustainability value remains difficult to assess because evidence spans efficiency, consumer behaviour, communication, governance, labour, and infrastructure. This structured integrative review asks when AI-enabled marketing can be interpreted as creating net sustainability…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "https://doi.org/10.1007/s43621-026-05557-9",
+      "featured": false
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-03842v1",
+      "type": "工作论文",
+      "title": "SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research",
+      "publisher": "arXiv",
+      "date": "2026-12-02",
+      "publishedDate": "2026-12-02",
+      "eventDate": "2026-12-02",
+      "dateNote": "预印本发布",
+      "sector": "企业出海",
+      "tags": [
+        "气候与碳",
+        "供应链与出海",
+        "预印本·非同行评审"
+      ],
+      "summary": "Studies of how indoor environments affect occupants combine cognitive tasks and questionnaires with environmental and physiological measurements, in climate chambers as well as in field laboratories and offices. General-purpose experiment software can implement each part of such a session, but the session-level logic must be programmed anew for every study:…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "http://arxiv.org/abs/2612.03842v1",
+      "featured": false
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-03535v1",
+      "type": "工作论文",
+      "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
+      "publisher": "arXiv",
+      "date": "2026-12-02",
+      "publishedDate": "2026-12-02",
+      "eventDate": "2026-12-02",
+      "dateNote": "预印本发布",
+      "sector": "人工智能",
+      "tags": [
+        "人工智能",
+        "供应链与出海",
+        "预印本·非同行评审"
+      ],
+      "summary": "Digital twins (DTs) enable pre-deployment validation of ubiquitous artificial intelligence in sustainable sixth-generation networks. Radio access network (RAN) DTs capture traffic dynamics, protocol operations, and radio conditions to evaluate resource-management and quality-of-service policies without service disruption. However, task-oriented RAN DTs face…",
+      "insight": "自动检索并完成原始链接核验；正式引用前请复核原文、适用范围及日期含义。",
+      "url": "http://arxiv.org/abs/2612.03535v1",
+      "featured": false
+    },
     {
       "id": "doi-10-3389-fpsyg-2026-2023573",
       "type": "学术论文",
