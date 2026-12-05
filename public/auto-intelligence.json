@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-04T01:09:26.443Z",
-  "weekRange": "2026.11.27—12.04",
+  "updatedAt": "2026-12-05T07:53:35.296Z",
+  "weekRange": "2026.11.28—12.05",
   "monthLabel": "2026年12月",
   "stories": [
+    {
+      "id": "govuk-www-gov-uk-government-speeches-human-rights-and-fundamental-freedoms-joi",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Human rights and fundamental freedoms: joint statement to the OSCE Ministerial Council 2026",
+      "summary": "UK and others recall that ensuring respect for human rights and fundamental freedoms is a prerequisite for lasting security and peace among and within States.",
+      "score": 6,
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
+      "tags": [
+        "政策法规"
+      ]
+    },
     {
       "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
       "sector": "高排放行业",
@@ -93,6 +110,27 @@
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1186-s42162-026-00703-z",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "A multi-agent artificial intelligence framework for climate change monitoring and renewable energy generation forecasting",
+      "summary": "Abstract Climate change and the transition to renewable energy generate heterogeneous evidence: policy and corporate sustainability reports, satellite and aerial imagery of environmental and infrastructure conditions, and time-series records of weather and energy generation. This paper presents a multi-agent artificial intelligence architecture in which thre…",
+      "score": 7,
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1186/s42162-026-00703-z",
+      "tags": [
+        "人工智能",
+        "能源转型",
+        "气候与碳",
+        "披露监管",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05451-4",
       "sector": "企业出海",
@@ -224,42 +262,6 @@
       ]
     },
     {
-      "id": "doi-10-1007-s43621-026-04975-z",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Employee artificial intelligence expertise strengthens the relationship between artificial intelligence adoption and credit risk assessment accuracy in Jordanian Islamic banks",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 7,
-      "publishedDate": "2026.11.27",
-      "eventDate": "2026.11.27",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-04975-z",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1186-s13705-026-00621-8",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "From energy crisis to solar boom: the political economy of decentralized clean energy transition in Pakistan",
-      "summary": "Abstract Background Since 2022, Pakistan has experienced a rapid surge of rooftop solar photovoltaic (PV) adoption as households and businesses increasingly shift toward distributed solar systems to reduce dependence on the national grid. This unprecedented shift raises critical questions for energy governance, energy system sustainability, and energy justic…",
-      "score": 7,
-      "publishedDate": "2026.11.27",
-      "eventDate": "2026.11.27",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1186/s13705-026-00621-8",
-      "tags": [
-        "能源转型",
-        "同行评审状态待核"
-      ]
-    },
-    {
       "id": "arxiv-arxiv-org-abs-2612-03842v1",
       "sector": "企业出海",
       "relevance": "直接 ESG",
@@ -314,9 +316,54 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02934-1",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.05",
+      "eventDate": "2026.12.05",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s44163-026-02934-1",
+      "tags": [
+        "人工智能",
+        "同行评审状态待核"
+      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s44163-026-02934-1",
+      "date": "2026-12-05",
+      "terms": [
+        "人工智能"
+      ]
+    },
+    {
+      "id": "doi-10-1186-s42162-026-00703-z",
+      "date": "2026-12-04",
+      "terms": [
+        "人工智能",
+        "政策监管",
+        "可再生能源",
+        "能源转型",
+        "气候风险",
+        "气候披露"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-speeches-human-rights-and-fundamental-freedoms-joi",
+      "date": "2026-12-04",
+      "terms": [
+        "新兴行业",
+        "政策监管"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05451-4",
       "date": "2026-12-03",
@@ -408,6 +455,15 @@
       ]
     },
     {
+      "id": "doi-10-1016-j-renene-2026-126805",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "电力系统",
+        "气候适应"
+      ]
+    },
+    {
       "id": "doi-10-1007-s43621-026-05506-6",
       "date": "2026-12-01",
       "terms": [
@@ -421,16 +477,6 @@
       "terms": [
         "人工智能",
         "能源效率"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-ecmx-2026-102505",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型",
-        "碳与排放"
       ]
     },
     {
@@ -500,13 +546,6 @@
       ]
     },
     {
-      "id": "doi-10-1007-s43621-026-04975-z",
-      "date": "2026-11-27",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
       "id": "doi-10-1186-s13705-026-00621-8",
       "date": "2026-11-27",
       "terms": [
@@ -535,16 +574,6 @@
         "气候风险",
         "水资源",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-3389-frai-2026-1984267",
-      "date": "2026-11-27",
-      "terms": [
-        "新能源",
-        "聚变能源",
-        "可再生能源",
-        "气候风险"
       ]
     },
     {
@@ -930,29 +959,6 @@
         "气候披露",
         "工作论文"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-case-studies-bringing-clean-solar-power-to-communi",
-      "date": "2026-11-04",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "可再生能源",
-        "能源转型",
-        "电力系统",
-        "绿色金融"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-06316v1",
-      "date": "2026-11-04",
-      "terms": [
-        "新兴行业",
-        "政策监管",
-        "聚变能源",
-        "气候风险",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
@@ -969,6 +975,12 @@
       "→"
     ],
     [
+      "新兴行业",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
+      "→"
+    ],
+    [
       "新能源",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
@@ -978,44 +990,36 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、高排放行业、新能源构成过去七日的主要行业信号",
-      "range": "2026.11.27—12.04",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海、高排放行业、新兴行业构成过去七日的主要行业信号",
+      "range": "2026.11.28—12.05",
+      "copy": "过去7天当前保留 6 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "新能源",
+          "人工智能",
           10
         ],
         [
-          "人工智能",
-          9
-        ],
-        [
-          "可再生能源",
-          9
-        ],
-        [
-          "工作论文",
-          9
-        ],
-        [
           "政策监管",
-          8
-        ],
-        [
-          "高排放行业",
-          8
+          10
         ],
         [
           "供应链与出海",
           7
         ],
         [
-          "碳与排放",
+          "可再生能源",
           7
         ],
         [
-          "能源转型",
+          "工作论文",
+          7
+        ],
+        [
+          "新能源",
+          7
+        ],
+        [
+          "高排放行业",
           7
         ],
         [
@@ -1023,23 +1027,31 @@
           6
         ],
         [
-          "气候风险",
+          "能源转型",
           6
         ],
         [
-          "水资源",
-          5
-        ],
-        [
-          "电力系统",
-          5
-        ],
-        [
           "气候披露",
+          5
+        ],
+        [
+          "碳与排放",
+          5
+        ],
+        [
+          "气候风险",
+          4
+        ],
+        [
+          "水资源",
           4
         ],
         [
           "污染防治",
+          4
+        ],
+        [
+          "电力系统",
           4
         ],
         [
@@ -1055,7 +1067,11 @@
           3
         ],
         [
-          "聚变能源",
+          "新兴行业",
+          3
+        ],
+        [
+          "气候适应",
           3
         ]
       ]
@@ -1063,8 +1079,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.04—12.04",
-      "copy": "过去30天词频基于 68 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.05—12.05",
+      "copy": "过去30天词频基于 67 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1072,7 +1088,7 @@
         ],
         [
           "新能源",
-          8
+          7
         ],
         [
           "政策监管",
@@ -1083,27 +1099,23 @@
           6
         ],
         [
-          "碳与排放",
+          "人工智能",
           6
         ],
         [
-          "人工智能",
-          5
-        ],
-        [
-          "可再生能源",
-          5
-        ],
-        [
-          "绿色金融",
-          5
+          "碳与排放",
+          6
         ],
         [
           "高排放行业",
           5
         ],
         [
-          "气候风险",
+          "绿色金融",
+          4
+        ],
+        [
+          "可再生能源",
           4
         ],
         [
@@ -1112,6 +1124,10 @@
         ],
         [
           "供应链与出海",
+          4
+        ],
+        [
+          "气候风险",
           4
         ],
         [
@@ -1127,19 +1143,19 @@
           3
         ],
         [
-          "污染防治",
-          3
-        ],
-        [
-          "能源效率",
-          3
-        ],
-        [
           "气候披露",
           3
         ],
         [
           "气候适应",
+          3
+        ],
+        [
+          "污染防治",
+          3
+        ],
+        [
+          "能源效率",
           3
         ],
         [
@@ -1152,10 +1168,6 @@
         ],
         [
           "数据中心",
-          2
-        ],
-        [
-          "聚变能源",
           2
         ],
         [
@@ -1397,17 +1409,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 26
+      "items": 27
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 54
+      "items": 53
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 48
+      "items": 46
     },
     {
       "source": "arXiv",
@@ -1415,7 +1427,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 18,
+  "verifiedCandidateCount": 15,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
