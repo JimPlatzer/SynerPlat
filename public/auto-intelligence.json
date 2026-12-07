@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T07:40:13.606Z",
-  "weekRange": "2026.11.29—12.06",
+  "updatedAt": "2026-12-07T00:38:38.817Z",
+  "weekRange": "2026.11.30—12.07",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -87,25 +87,6 @@
       "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
       "tags": [
         "政策法规"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05082-9",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Corporate climate risk attention improves ESG performance through transparency, media oversight, and green innovation with supply chain spillovers",
-      "summary": "Abstract Climate risk poses a systemic economic threat to firms. Yet the role of managerial cognition-specifically, how climate risk attention (CRA) translates macro-level pressures into micro-level governance responses-remains underexplored. This study examines the impact of CRA on corporate ESG performance, its transmission mechanisms, and its boundary con…",
-      "score": 8,
-      "publishedDate": "2026.11.29",
-      "eventDate": "2026.11.29",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05082-9",
-      "tags": [
-        "气候与碳",
-        "供应链与出海",
-        "同行评审状态待核"
       ]
     }
   ],
@@ -236,25 +217,6 @@
       "dateNote": "论文发表",
       "source": "Oxford University Press (OUP)",
       "url": "https://doi.org/10.1093/oxfclm/kgag017",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43937-026-00227-3",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Evaluating the structural limits of the Philippines renewable energy transition under Republic Act of 9513",
-      "summary": "Abstract The Philippines enacted the Republic Act No. 9513 to establish a legislative foundation for the transition to sustainable energy, designed to achieve a 35% renewable generation share by 2030 and 50% by 2040 under the Philippine Energy Plan (PEP 2023–2050). Despite having a legislative framework, a profound disconnect in deployment remains between su…",
-      "score": 7,
-      "publishedDate": "2026.11.29",
-      "eventDate": "2026.11.29",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43937-026-00227-3",
       "tags": [
         "能源转型",
         "气候与碳",
@@ -412,13 +374,6 @@
       ]
     },
     {
-      "id": "doi-10-1007-s44282-026-00674-2",
-      "date": "2026-12-02",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
       "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
       "date": "2026-12-01",
       "terms": [
@@ -444,39 +399,6 @@
         "高排放行业",
         "碳与排放",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43939-026-01049-9",
-      "date": "2026-12-01",
-      "terms": [
-        "人工智能",
-        "可再生能源"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-renene-2026-126805",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "电力系统",
-        "气候适应"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05506-6",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "可再生能源"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-energy-2026-143373",
-      "date": "2026-12-01",
-      "terms": [
-        "人工智能",
-        "能源效率"
       ]
     },
     {
@@ -902,57 +824,19 @@
       "terms": [
         "人工智能"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-09552v1",
-      "date": "2026-11-06",
-      "terms": [
-        "新能源",
-        "碳与排放",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-09251v1",
-      "date": "2026-11-06",
-      "terms": [
-        "新能源",
-        "高性能计算",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-09213v1",
-      "date": "2026-11-06",
-      "terms": [
-        "绿色金融",
-        "碳与排放",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-3389-fclim-2026-1985153",
-      "date": "2026-11-06",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型",
-        "碳与排放",
-        "水资源"
-      ]
     }
   ],
   "sectorInsights": [
     [
-      "企业出海",
+      "高排放行业",
       "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       2,
       "→"
     ],
     [
-      "高排放行业",
-      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      2,
+      "企业出海",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
       "→"
     ],
     [
@@ -971,24 +855,16 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、高排放行业、新兴行业构成过去七日的主要行业信号",
-      "range": "2026.11.29—12.06",
-      "copy": "过去7天当前保留 6 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "高排放行业、企业出海、新兴行业构成过去七日的主要行业信号",
+      "range": "2026.11.30—12.07",
+      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
-        [
-          "人工智能",
-          10
-        ],
         [
           "政策监管",
           10
         ],
         [
-          "供应链与出海",
-          7
-        ],
-        [
-          "可再生能源",
+          "人工智能",
           7
         ],
         [
@@ -996,20 +872,16 @@
           7
         ],
         [
-          "新能源",
-          7
-        ],
-        [
           "高排放行业",
           7
         ],
         [
-          "企业出海",
+          "供应链与出海",
           6
         ],
         [
-          "能源转型",
-          6
+          "企业出海",
+          5
         ],
         [
           "气候披露",
@@ -1020,7 +892,15 @@
           5
         ],
         [
-          "气候风险",
+          "能源转型",
+          5
+        ],
+        [
+          "可再生能源",
+          4
+        ],
+        [
+          "新能源",
           4
         ],
         [
@@ -1032,15 +912,7 @@
           4
         ],
         [
-          "电力系统",
-          4
-        ],
-        [
           "绿色金融",
-          4
-        ],
-        [
-          "能源效率",
           4
         ],
         [
@@ -1052,7 +924,11 @@
           3
         ],
         [
-          "气候适应",
+          "气候风险",
+          3
+        ],
+        [
+          "能源效率",
           3
         ]
       ]
@@ -1060,19 +936,19 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.06—12.06",
-      "copy": "过去30天词频基于 65 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.07—12.07",
+      "copy": "过去30天词频基于 56 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
           10
         ],
         [
-          "新能源",
+          "政策监管",
           7
         ],
         [
-          "政策监管",
+          "新能源",
           7
         ],
         [
@@ -1081,11 +957,11 @@
         ],
         [
           "人工智能",
-          6
+          5
         ],
         [
           "碳与排放",
-          6
+          5
         ],
         [
           "高排放行业",
@@ -1096,7 +972,11 @@
           5
         ],
         [
-          "可再生能源",
+          "供应链与出海",
+          4
+        ],
+        [
+          "气候风险",
           4
         ],
         [
@@ -1104,11 +984,7 @@
           4
         ],
         [
-          "供应链与出海",
-          4
-        ],
-        [
-          "气候风险",
+          "可再生能源",
           4
         ],
         [
@@ -1124,19 +1000,19 @@
           3
         ],
         [
-          "气候适应",
-          3
-        ],
-        [
           "污染防治",
           3
         ],
         [
-          "能源效率",
+          "气候披露",
           3
         ],
         [
-          "气候披露",
+          "气候适应",
+          3
+        ],
+        [
+          "能源效率",
           3
         ],
         [
@@ -1157,10 +1033,6 @@
         ],
         [
           "自然与林业",
-          2
-        ],
-        [
-          "高性能计算",
           2
         ]
       ]
@@ -1394,13 +1266,13 @@
     },
     {
       "source": "GOV.UK",
-      "status": "ok",
-      "items": 52
+      "status": "error",
+      "message": "fetch failed"
     },
     {
       "source": "Crossref",
-      "status": "ok",
-      "items": 45
+      "status": "error",
+      "message": "fetch failed"
     },
     {
       "source": "arXiv",
@@ -1408,7 +1280,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 15,
+  "verifiedCandidateCount": 0,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
