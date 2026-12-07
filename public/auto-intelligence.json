@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:38:38.817Z",
+  "updatedAt": "2026-12-07T08:21:04.984Z",
   "weekRange": "2026.11.30—12.07",
   "monthLabel": "2026年12月",
   "stories": [
@@ -91,6 +91,25 @@
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1007-s43546-026-01625-4",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Climate risk exposure, ESG disclosure, and mutual fund performance: evidence from an Indian mutual fund panel (2016–2023)",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 7,
+      "publishedDate": "2026.12.07",
+      "eventDate": "2026.12.07",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43546-026-01625-4",
+      "tags": [
+        "气候与碳",
+        "披露监管",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "doi-10-1186-s42162-026-00703-z",
       "sector": "人工智能",
@@ -224,81 +243,90 @@
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2612-03842v1",
-      "sector": "企业出海",
+      "id": "arxiv-arxiv-org-abs-2612-07784v1",
+      "sector": "新兴行业",
       "relevance": "直接 ESG",
       "event": "工作论文",
-      "title": "SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research",
-      "summary": "Studies of how indoor environments affect occupants combine cognitive tasks and questionnaires with environmental and physiological measurements, in climate chambers as well as in field laboratories and offices. General-purpose experiment software can implement each part of such a session, but the session-level logic must be programmed anew for every study:…",
+      "title": "Cross-Source Disagreement in U.S. News Is Concentrated in a Minority of Matched Claims",
+      "summary": "News sources covering the same events often diverge in the claims they report. Existing measures summarize this divergence with a single score per news source. In contrast, we present a claim-level statistical analysis of cross-source disagreement. Analyzing year-long corpora of sixteen mainstream U.S. news sources on climate change, abortion, and election f…",
       "score": 6,
-      "publishedDate": "2026.12.02",
-      "eventDate": "2026.12.02",
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
       "dateNote": "预印本发布",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.03842v1",
+      "url": "http://arxiv.org/abs/2612.07784v1",
       "tags": [
         "气候与碳",
-        "供应链与出海",
         "预印本·非同行评审"
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2612-03535v1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
+      "id": "arxiv-arxiv-org-abs-2612-07688v1",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
       "event": "工作论文",
-      "title": "Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization",
-      "summary": "Digital twins (DTs) enable pre-deployment validation of ubiquitous artificial intelligence in sustainable sixth-generation networks. Radio access network (RAN) DTs capture traffic dynamics, protocol operations, and radio conditions to evaluate resource-management and quality-of-service policies without service disruption. However, task-oriented RAN DTs face…",
+      "title": "A landscape-level pangenomic framework reveals both adaptation and vulnerability in a secretive bird",
+      "summary": "Structural genetic variants play key roles in evolution, but their contributions to adaptation have never been considered in a conservation context across the range of a species. The Montezuma quail (Cyrtonyx montezumae) is a ground-dwelling bird inhabiting arid and montane habitats from southern Mexico to the southwestern United States, and it provides an o…",
       "score": 6,
-      "publishedDate": "2026.12.02",
-      "eventDate": "2026.12.02",
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
       "dateNote": "预印本发布",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.03535v1",
+      "url": "http://arxiv.org/abs/2612.07688v1",
       "tags": [
-        "人工智能",
-        "供应链与出海",
+        "气候与碳",
+        "自然与生物多样性",
         "预印本·非同行评审"
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2611-40849v1",
+      "id": "arxiv-arxiv-org-abs-2612-07671v1",
       "sector": "高排放行业",
       "relevance": "直接 ESG",
       "event": "工作论文",
-      "title": "Emerging Thermal-Metabolic Control of Phytoplankton Annual Cycles: Extending the Critical Depth Hypothesis",
-      "summary": "While the Critical Depth Hypothesis (CDH) established physical mixing and light availability as primary drivers of phytoplankton annual cycle, global thermal restructuring requires expanding this paradigm to incorporate temperature-dependent biological kinetics. We introduce a non-autonomous framework that extends the CDH into a temperature-dependent paradig…",
+      "title": "Unequal exposure to air pollution shapes distinct cooperative regimes",
+      "summary": "Climate-neutral urban transitions require residents with unequal resources to contribute towards shared environmental goals. While previous research has focused on the magnitude of inequality, less is understood about how the distribution of environmental disadvantage shapes collective action. We explore this question through a citizen science collective-ris…",
       "score": 6,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
       "dateNote": "预印本发布",
       "source": "arXiv",
-      "url": "http://arxiv.org/abs/2611.40849v1",
+      "url": "http://arxiv.org/abs/2612.07671v1",
       "tags": [
         "气候与碳",
         "预印本·非同行评审"
       ]
     },
     {
-      "id": "doi-10-1007-s44163-026-02934-1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.05",
-      "eventDate": "2026.12.05",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s44163-026-02934-1",
+      "id": "arxiv-arxiv-org-abs-2612-07527v1",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+      "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions,…",
+      "score": 6,
+      "publishedDate": "2026.12.04",
+      "eventDate": "2026.12.04",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.07527v1",
       "tags": [
-        "人工智能",
-        "同行评审状态待核"
+        "气候与碳",
+        "预印本·非同行评审"
       ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s43546-026-01625-4",
+      "date": "2026-12-07",
+      "terms": [
+        "企业出海",
+        "政策监管",
+        "气候风险",
+        "气候披露"
+      ]
+    },
     {
       "id": "doi-10-1007-s44163-026-02934-1",
       "date": "2026-12-05",
@@ -324,6 +352,42 @@
       "terms": [
         "新兴行业",
         "政策监管"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-07784v1",
+      "date": "2026-12-04",
+      "terms": [
+        "新兴行业",
+        "气候风险",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-07688v1",
+      "date": "2026-12-04",
+      "terms": [
+        "新兴行业",
+        "网络安全",
+        "自然与生物多样性",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-07671v1",
+      "date": "2026-12-04",
+      "terms": [
+        "高排放行业",
+        "污染防治",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-07527v1",
+      "date": "2026-12-04",
+      "terms": [
+        "新兴行业",
+        "工作论文"
       ]
     },
     {
@@ -374,6 +438,13 @@
       ]
     },
     {
+      "id": "doi-10-1007-s44282-026-00674-2",
+      "date": "2026-12-02",
+      "terms": [
+        "人工智能"
+      ]
+    },
+    {
       "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
       "date": "2026-12-01",
       "terms": [
@@ -399,6 +470,39 @@
         "高排放行业",
         "碳与排放",
         "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43939-026-01049-9",
+      "date": "2026-12-01",
+      "terms": [
+        "人工智能",
+        "可再生能源"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-renene-2026-126805",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "电力系统",
+        "气候适应"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05506-6",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "可再生能源"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-energy-2026-143373",
+      "date": "2026-12-01",
+      "terms": [
+        "人工智能",
+        "能源效率"
       ]
     },
     {
@@ -857,34 +961,54 @@
       "label": "过去一周总结",
       "title": "高排放行业、企业出海、新兴行业构成过去七日的主要行业信号",
       "range": "2026.11.30—12.07",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
+        [
+          "工作论文",
+          10
+        ],
         [
           "政策监管",
           10
         ],
         [
           "人工智能",
-          7
-        ],
-        [
-          "工作论文",
-          7
+          9
         ],
         [
           "高排放行业",
           7
         ],
         [
+          "企业出海",
+          6
+        ],
+        [
           "供应链与出海",
           6
         ],
         [
-          "企业出海",
-          5
+          "可再生能源",
+          6
+        ],
+        [
+          "新兴行业",
+          6
+        ],
+        [
+          "新能源",
+          6
         ],
         [
           "气候披露",
+          6
+        ],
+        [
+          "气候风险",
+          5
+        ],
+        [
+          "污染防治",
           5
         ],
         [
@@ -896,19 +1020,7 @@
           5
         ],
         [
-          "可再生能源",
-          4
-        ],
-        [
-          "新能源",
-          4
-        ],
-        [
           "水资源",
-          4
-        ],
-        [
-          "污染防治",
           4
         ],
         [
@@ -916,19 +1028,27 @@
           4
         ],
         [
+          "能源效率",
+          4
+        ],
+        [
           "数字化与数据",
           3
         ],
         [
-          "新兴行业",
+          "气候适应",
           3
         ],
         [
-          "气候风险",
+          "电力系统",
           3
         ],
         [
-          "能源效率",
+          "网络安全",
+          3
+        ],
+        [
+          "自然与生物多样性",
           3
         ]
       ]
@@ -937,7 +1057,7 @@
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
       "range": "2026.11.07—12.07",
-      "copy": "过去30天词频基于 56 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "copy": "过去30天词频基于 66 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -952,12 +1072,12 @@
           7
         ],
         [
-          "能源转型",
+          "人工智能",
           6
         ],
         [
-          "人工智能",
-          5
+          "能源转型",
+          6
         ],
         [
           "碳与排放",
@@ -968,19 +1088,19 @@
           5
         ],
         [
-          "绿色金融",
+          "气候风险",
           5
         ],
         [
-          "供应链与出海",
-          4
-        ],
-        [
-          "气候风险",
-          4
-        ],
-        [
           "电力系统",
+          4
+        ],
+        [
+          "绿色金融",
+          4
+        ],
+        [
+          "供应链与出海",
           4
         ],
         [
@@ -988,16 +1108,16 @@
           4
         ],
         [
-          "水资源",
+          "新兴行业",
           4
         ],
         [
           "企业出海",
-          3
+          4
         ],
         [
-          "新兴行业",
-          3
+          "水资源",
+          4
         ],
         [
           "污染防治",
@@ -1029,6 +1149,10 @@
         ],
         [
           "数字化与数据",
+          2
+        ],
+        [
+          "网络安全",
           2
         ],
         [
@@ -1266,13 +1390,13 @@
     },
     {
       "source": "GOV.UK",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 52
     },
     {
       "source": "Crossref",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 43
     },
     {
       "source": "arXiv",
@@ -1280,7 +1404,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 0,
+  "verifiedCandidateCount": 17,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
