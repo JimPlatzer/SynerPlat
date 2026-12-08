@@ -1,8 +1,44 @@
 {
-  "updatedAt": "2026-12-07T08:21:04.984Z",
-  "weekRange": "2026.11.30—12.07",
+  "updatedAt": "2026-12-08T10:59:08.383Z",
+  "weekRange": "2026.12.01—12.08",
   "monthLabel": "2026年12月",
   "stories": [
+    {
+      "id": "govuk-www-gov-uk-government-news-new-flood-and-coastal-strategy-to-put-communi",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "New flood and coastal strategy to put communities at heart of climate plans",
+      "summary": "New consultation launched on making homes, businesses and essential infrastructure more resilient to nation’s changing climate",
+      "score": 6,
+      "publishedDate": "2026.12.08",
+      "eventDate": "2026.12.08",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
+      "tags": [
+        "气候与碳",
+        "政策法规"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-south-africas-energy-transition-gains-momentu",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
+      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
+      "score": 9,
+      "publishedDate": "2026.12.07",
+      "eventDate": "2026.12.07",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
+      "tags": [
+        "能源转型",
+        "政策法规"
+      ]
+    },
     {
       "id": "govuk-www-gov-uk-government-speeches-human-rights-and-fundamental-freedoms-joi",
       "sector": "新兴行业",
@@ -36,58 +72,6 @@
       "tags": [
         "政策法规"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-tens-of-thousands-of-clean-energy-roles-for-b",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "Tens of thousands of clean energy roles for British NEETs",
-      "summary": "Government and industry join forces to help young people into work following Milburn Review",
-      "score": 6,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
-      "tags": [
-        "政策法规"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-nda-supply-chain-awards-2027-now-open-for-ent",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "NDA Supply Chain Awards 2027 now open for entry",
-      "summary": "Nominations now being accepted for the NDA 2027 Supply Chain awards",
-      "score": 6,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/nda-supply-chain-awards-2027-now-open-for-entry",
-      "tags": [
-        "供应链与出海",
-        "政策法规"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-anglian-water-fined-600000-for-norfolk-pollut",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "Anglian Water fined £600,000 for Norfolk pollution",
-      "summary": "Sewage overwhelmed river - 4,000 fish died",
-      "score": 6,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
-      "tags": [
-        "政策法规"
-      ]
     }
   ],
   "watchlist": [
@@ -108,6 +92,45 @@
         "气候与碳",
         "披露监管",
         "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02962-x",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "A Hybrid artificial intelligence framework for climate risk prediction and adaptive resilience planning in Papua New Guinea",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 7,
+      "publishedDate": "2026.12.07",
+      "eventDate": "2026.12.07",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s44163-026-02962-x",
+      "tags": [
+        "人工智能",
+        "气候与碳",
+        "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-11647v1",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "工作论文",
+      "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
+      "summary": "The rapid growth of AI has increased data center water consumption, both onsite for cooling and offsite at the power plants that generate data center electricity. Existing estimates of data center water consumption are typically national or regional annual totals, yet water is a local and seasonal resource with limited fungibility: it flows in one direction…",
+      "score": 7,
+      "publishedDate": "2026.12.07",
+      "eventDate": "2026.12.07",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.11647v1",
+      "tags": [
+        "人工智能",
+        "气候与碳",
+        "披露监管",
+        "预印本·非同行评审"
       ]
     },
     {
@@ -224,25 +247,6 @@
       ]
     },
     {
-      "id": "doi-10-1093-oxfclm-kgag017",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Corporate Criminal Liability in Renewable Energy Value Chains: Attribution, Supply-Chain Culpability, and Energy Justice",
-      "summary": "Abstract The transition to renewable energy is essential to decarbonisation, yet the value chains that make it possible (critical-mineral extraction, component manufacturing, project finance, and market representation) are increasingly linked to serious corporate harms, from forced labour and Indigenous dispossession to greenwashing and green-finance fraud.…",
-      "score": 7,
-      "publishedDate": "2026.11.30",
-      "eventDate": "2026.11.30",
-      "dateNote": "论文发表",
-      "source": "Oxford University Press (OUP)",
-      "url": "https://doi.org/10.1093/oxfclm/kgag017",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "同行评审状态待核"
-      ]
-    },
-    {
       "id": "arxiv-arxiv-org-abs-2612-07784v1",
       "sector": "新兴行业",
       "relevance": "直接 ESG",
@@ -296,27 +300,18 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-07527v1",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
-      "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions,…",
-      "score": 6,
-      "publishedDate": "2026.12.04",
-      "eventDate": "2026.12.04",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.07527v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "govuk-www-gov-uk-government-news-new-flood-and-coastal-strategy-to-put-communi",
+      "date": "2026-12-08",
+      "terms": [
+        "新兴行业",
+        "政策监管",
+        "气候适应"
+      ]
+    },
     {
       "id": "doi-10-1007-s43546-026-01625-4",
       "date": "2026-12-07",
@@ -325,6 +320,43 @@
         "政策监管",
         "气候风险",
         "气候披露"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-south-africas-energy-transition-gains-momentu",
+      "date": "2026-12-07",
+      "terms": [
+        "新能源",
+        "政策监管",
+        "能源转型"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02962-x",
+      "date": "2026-12-07",
+      "terms": [
+        "人工智能",
+        "气候风险"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-11647v1",
+      "date": "2026-12-07",
+      "terms": [
+        "人工智能",
+        "政策监管",
+        "数据中心",
+        "电力系统",
+        "气候披露",
+        "水资源",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02969-4",
+      "date": "2026-12-07",
+      "terms": [
+        "人工智能"
       ]
     },
     {
@@ -473,11 +505,27 @@
       ]
     },
     {
+      "id": "doi-10-1016-j-renene-2026-126823",
+      "date": "2026-12-01",
+      "terms": [
+        "新兴行业"
+      ]
+    },
+    {
       "id": "doi-10-1007-s43939-026-01049-9",
       "date": "2026-12-01",
       "terms": [
         "人工智能",
         "可再生能源"
+      ]
+    },
+    {
+      "id": "doi-10-1016-j-renene-2026-126810",
+      "date": "2026-12-01",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "碳与排放"
       ]
     },
     {
@@ -490,19 +538,10 @@
       ]
     },
     {
-      "id": "doi-10-1007-s43621-026-05506-6",
+      "id": "doi-10-1016-j-renene-2026-126804",
       "date": "2026-12-01",
       "terms": [
-        "新能源",
-        "可再生能源"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-energy-2026-143373",
-      "date": "2026-12-01",
-      "terms": [
-        "人工智能",
-        "能源效率"
+        "新能源"
       ]
     },
     {
@@ -514,34 +553,6 @@
         "能源转型",
         "碳与排放",
         "绿色金融"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-tens-of-thousands-of-clean-energy-roles-for-b",
-      "date": "2026-11-30",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "能源转型"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-nda-supply-chain-awards-2027-now-open-for-ent",
-      "date": "2026-11-30",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "供应链与出海"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-anglian-water-fined-600000-for-norfolk-pollut",
-      "date": "2026-11-30",
-      "terms": [
-        "高排放行业",
-        "政策监管",
-        "污染防治",
-        "水资源"
       ]
     },
     {
@@ -921,36 +932,23 @@
         "自然与生物多样性",
         "工作论文"
       ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-04806-1",
-      "date": "2026-11-07",
-      "terms": [
-        "人工智能"
-      ]
     }
   ],
   "sectorInsights": [
     [
-      "高排放行业",
+      "新兴行业",
       "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       2,
       "→"
     ],
     [
-      "企业出海",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
-    ],
-    [
-      "新兴行业",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
-    ],
-    [
       "新能源",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
+      "→"
+    ],
+    [
+      "高排放行业",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -959,76 +957,76 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "高排放行业、企业出海、新兴行业构成过去七日的主要行业信号",
-      "range": "2026.11.30—12.07",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "新兴行业、新能源、高排放行业构成过去七日的主要行业信号",
+      "range": "2026.12.01—12.08",
+      "copy": "过去7天当前保留 4 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "工作论文",
-          10
-        ],
-        [
-          "政策监管",
-          10
-        ],
-        [
           "人工智能",
+          10
+        ],
+        [
+          "工作论文",
           9
         ],
         [
-          "高排放行业",
-          7
-        ],
-        [
-          "企业出海",
-          6
-        ],
-        [
-          "供应链与出海",
-          6
-        ],
-        [
-          "可再生能源",
-          6
+          "政策监管",
+          9
         ],
         [
           "新兴行业",
-          6
-        ],
-        [
-          "新能源",
-          6
+          7
         ],
         [
           "气候披露",
           6
         ],
         [
+          "新能源",
+          5
+        ],
+        [
           "气候风险",
           5
         ],
         [
-          "污染防治",
+          "高排放行业",
           5
+        ],
+        [
+          "企业出海",
+          4
+        ],
+        [
+          "供应链与出海",
+          4
+        ],
+        [
+          "可再生能源",
+          4
         ],
         [
           "碳与排放",
-          5
+          4
         ],
         [
-          "能源转型",
-          5
+          "气候适应",
+          4
         ],
         [
           "水资源",
           4
         ],
         [
-          "绿色金融",
+          "污染防治",
           4
         ],
         [
-          "能源效率",
+          "电力系统",
+          4
+        ],
+        [
+          "能源转型",
           4
         ],
         [
@@ -1036,15 +1034,19 @@
           3
         ],
         [
-          "气候适应",
+          "数据中心",
           3
         ],
         [
-          "电力系统",
+          "绿色金融",
           3
         ],
         [
           "网络安全",
+          3
+        ],
+        [
+          "能源效率",
           3
         ],
         [
@@ -1056,8 +1058,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.07—12.07",
-      "copy": "过去30天词频基于 66 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.08—12.08",
+      "copy": "过去30天词频基于 68 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1084,12 +1086,16 @@
           5
         ],
         [
+          "气候风险",
+          5
+        ],
+        [
           "高排放行业",
           5
         ],
         [
-          "气候风险",
-          5
+          "新兴行业",
+          4
         ],
         [
           "电力系统",
@@ -1100,27 +1106,19 @@
           4
         ],
         [
-          "供应链与出海",
-          4
-        ],
-        [
           "可再生能源",
           4
         ],
         [
-          "新兴行业",
-          4
-        ],
-        [
-          "企业出海",
+          "供应链与出海",
           4
         ],
         [
           "水资源",
-          4
+          3
         ],
         [
-          "污染防治",
+          "企业出海",
           3
         ],
         [
@@ -1132,7 +1130,7 @@
           3
         ],
         [
-          "能源效率",
+          "污染防治",
           3
         ],
         [
@@ -1140,12 +1138,16 @@
           3
         ],
         [
-          "区域环境治理",
+          "数据中心",
           3
         ],
         [
-          "数据中心",
+          "能源效率",
           3
+        ],
+        [
+          "区域环境治理",
+          2
         ],
         [
           "数字化与数据",
@@ -1163,6 +1165,15 @@
     }
   },
   "monthlyHighlights": [
+    {
+      "date": "12.07",
+      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
+      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
+      "sector": "新能源",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
+      "score": 9
+    },
     {
       "date": "12.01",
       "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
@@ -1333,18 +1344,18 @@
       "source": "Frontiers Media SA",
       "url": "https://doi.org/10.3389/frai.2026.1969275",
       "score": 8
-    },
-    {
-      "date": "10.20",
-      "title": "Integrated cost–risk optimization of sustainable reverse supply chain networks for medical waste using artificial intelligence with energy consumption and uncertainty considerations",
-      "summary": "Medical waste generated from laboratories and diagnostic centers has increased considerably in recent years, creating serious environmental and public health concerns. Efficient management of such hazardous waste is essential to reduce disposal risks and ensure sustainable healthcare operations. This study develops a reverse supply chain network for the mana…",
-      "sector": "人工智能",
-      "source": "Frontiers Media SA",
-      "url": "https://doi.org/10.3389/frsus.2026.1927379",
-      "score": 8
     }
   ],
   "annualHighlights": [
+    {
+      "date": "12.07",
+      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
+      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
+      "sector": "新能源",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
+      "score": 9
+    },
     {
       "date": "11.17",
       "title": "UK leads international cooperation on sustainable export finance",
@@ -1386,17 +1397,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 27
+      "items": 24
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 52
+      "items": 51
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 43
+      "items": 44
     },
     {
       "source": "arXiv",
@@ -1404,7 +1415,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 17,
+  "verifiedCandidateCount": 18,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
