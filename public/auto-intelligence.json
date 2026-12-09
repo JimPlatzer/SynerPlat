@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:37:17.083Z",
+  "updatedAt": "2026-12-09T11:31:10.621Z",
   "weekRange": "2026.12.02—12.09",
   "monthLabel": "2026年12月",
   "stories": [
@@ -194,6 +194,24 @@
       ]
     },
     {
+      "id": "arxiv-arxiv-org-abs-2612-12850v1",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "工作论文",
+      "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
+      "summary": "Sustainable renovation of existing buildings requires the integration of heterogeneous geometric, thermal, and sensor data with expert knowledge and physical renovation processes. This paper presents an approach combining Extended Reality (XR) and Artificial Intelligence (AI), structured around the stages Measure, Model, and Make. Multimodal building data ar…",
+      "score": 6,
+      "publishedDate": "2026.12.08",
+      "eventDate": "2026.12.08",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.12850v1",
+      "tags": [
+        "人工智能",
+        "预印本·非同行评审"
+      ]
+    },
+    {
       "id": "arxiv-arxiv-org-abs-2612-07784v1",
       "sector": "新兴行业",
       "relevance": "直接 ESG",
@@ -247,6 +265,24 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02969-4",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Learning energy for sustainable learning with artificial intelligence in higher education",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.07",
+      "eventDate": "2026.12.07",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s44163-026-02969-4",
+      "tags": [
+        "人工智能",
+        "同行评审状态待核"
+      ]
     }
   ],
   "keywordEvents": [
@@ -257,6 +293,14 @@
         "新兴行业",
         "政策监管",
         "气候适应"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-12850v1",
+      "date": "2026-12-08",
+      "terms": [
+        "人工智能",
+        "工作论文"
       ]
     },
     {
@@ -297,6 +341,20 @@
         "气候披露",
         "水资源",
         "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02969-4",
+      "date": "2026-12-07",
+      "terms": [
+        "人工智能"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02934-1",
+      "date": "2026-12-05",
+      "terms": [
+        "人工智能"
       ]
     },
     {
@@ -400,6 +458,13 @@
         "数字化与数据",
         "供应链与出海",
         "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44282-026-00674-2",
+      "date": "2026-12-02",
+      "terms": [
+        "人工智能"
       ]
     },
     {
@@ -839,39 +904,39 @@
       "label": "过去一周总结",
       "title": "新兴行业、新能源构成过去七日的主要行业信号",
       "range": "2026.12.02—12.09",
-      "copy": "过去7天当前保留 3 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "copy": "过去7天当前保留 3 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "政策监管",
+          "人工智能",
           10
         ],
         [
           "工作论文",
-          9
+          8
         ],
         [
-          "人工智能",
+          "政策监管",
           8
         ],
         [
           "新兴行业",
-          7
-        ],
-        [
-          "气候披露",
-          7
-        ],
-        [
-          "气候风险",
           6
         ],
         [
-          "企业出海",
+          "气候披露",
+          6
+        ],
+        [
+          "气候风险",
           5
         ],
         [
+          "企业出海",
+          4
+        ],
+        [
           "供应链与出海",
-          5
+          4
         ],
         [
           "能源转型",
@@ -935,7 +1000,7 @@
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
       "range": "2026.11.09—12.09",
-      "copy": "过去30天词频基于 60 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "copy": "过去30天词频基于 64 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -946,16 +1011,16 @@
           7
         ],
         [
+          "人工智能",
+          6
+        ],
+        [
           "新能源",
           6
         ],
         [
           "能源转型",
           6
-        ],
-        [
-          "人工智能",
-          5
         ],
         [
           "碳与排放",
@@ -1272,26 +1337,26 @@
   "sourceHealth": [
     {
       "source": "Federal Register",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 30
     },
     {
       "source": "GOV.UK",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 48
     },
     {
       "source": "Crossref",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 40
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 40
     }
   ],
-  "verifiedCandidateCount": 0,
+  "verifiedCandidateCount": 12,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
