@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T10:59:08.383Z",
-  "weekRange": "2026.12.01—12.08",
+  "updatedAt": "2026-12-09T00:37:17.083Z",
+  "weekRange": "2026.12.02—12.09",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -52,23 +52,6 @@
       "dateNote": "发布",
       "source": "UK Government",
       "url": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
-      "tags": [
-        "政策法规"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
-      "summary": "The latest report by the EA’s Chief Regulator shows waste, agricultural pollution and landfill-related incidents are all significantly down",
-      "score": 8,
-      "publishedDate": "2026.12.01",
-      "eventDate": "2026.12.01",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
       "tags": [
         "政策法规"
       ]
@@ -211,42 +194,6 @@
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2612-01972v1",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Electrical and optical properties of hydrothermally-reduced graphene oxide",
-      "summary": "Reducing graphene oxide (GO) without toxic chemicals is a goal for sustainable production of conductive carbon materials. We report a comparative study of hydrothermal reduction of GO in water and aqueous ammonia solution (GO-NH4OH). Reduction was examined at temperatures of 25-200 $^\\circ$C, yielding reduced GO with O/C ratios of 0.14 in water and 0.13 in a…",
-      "score": 7,
-      "publishedDate": "2026.12.01",
-      "eventDate": "2026.12.01",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.01972v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-01549v1",
-      "sector": "高排放行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid",
-      "summary": "Biomass-derived carbon dots (CDs) are promising nanomaterials for optical, biotechnological, and agricultural applications because of their tunable photoluminescence and potential biological compatibility. In this study, CDs were synthesized from industrial orange by product through a microwave assisted route under three conditions: without an additional aci…",
-      "score": 7,
-      "publishedDate": "2026.12.01",
-      "eventDate": "2026.12.01",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.01549v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
       "id": "arxiv-arxiv-org-abs-2612-07784v1",
       "sector": "新兴行业",
       "relevance": "直接 ESG",
@@ -353,20 +300,6 @@
       ]
     },
     {
-      "id": "doi-10-1007-s44163-026-02969-4",
-      "date": "2026-12-07",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02934-1",
-      "date": "2026-12-05",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
       "id": "doi-10-1186-s42162-026-00703-z",
       "date": "2026-12-04",
       "terms": [
@@ -470,13 +403,6 @@
       ]
     },
     {
-      "id": "doi-10-1007-s44282-026-00674-2",
-      "date": "2026-12-02",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
       "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
       "date": "2026-12-01",
       "terms": [
@@ -502,46 +428,6 @@
         "高排放行业",
         "碳与排放",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-renene-2026-126823",
-      "date": "2026-12-01",
-      "terms": [
-        "新兴行业"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43939-026-01049-9",
-      "date": "2026-12-01",
-      "terms": [
-        "人工智能",
-        "可再生能源"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-renene-2026-126810",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "碳与排放"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-renene-2026-126805",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源",
-        "电力系统",
-        "气候适应"
-      ]
-    },
-    {
-      "id": "doi-10-1016-j-renene-2026-126804",
-      "date": "2026-12-01",
-      "terms": [
-        "新能源"
       ]
     },
     {
@@ -946,23 +832,17 @@
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
-    ],
-    [
-      "高排放行业",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
     ]
   ],
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "新兴行业、新能源、高排放行业构成过去七日的主要行业信号",
-      "range": "2026.12.01—12.08",
-      "copy": "过去7天当前保留 4 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "新兴行业、新能源构成过去七日的主要行业信号",
+      "range": "2026.12.02—12.09",
+      "copy": "过去7天当前保留 3 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "人工智能",
+          "政策监管",
           10
         ],
         [
@@ -970,8 +850,8 @@
           9
         ],
         [
-          "政策监管",
-          9
+          "人工智能",
+          8
         ],
         [
           "新兴行业",
@@ -979,55 +859,27 @@
         ],
         [
           "气候披露",
-          6
-        ],
-        [
-          "新能源",
-          5
+          7
         ],
         [
           "气候风险",
-          5
-        ],
-        [
-          "高排放行业",
-          5
+          6
         ],
         [
           "企业出海",
-          4
+          5
         ],
         [
           "供应链与出海",
-          4
-        ],
-        [
-          "可再生能源",
-          4
-        ],
-        [
-          "碳与排放",
-          4
-        ],
-        [
-          "气候适应",
-          4
-        ],
-        [
-          "水资源",
-          4
-        ],
-        [
-          "污染防治",
-          4
-        ],
-        [
-          "电力系统",
-          4
+          5
         ],
         [
           "能源转型",
           4
+        ],
+        [
+          "可再生能源",
+          3
         ],
         [
           "数字化与数据",
@@ -1035,6 +887,26 @@
         ],
         [
           "数据中心",
+          3
+        ],
+        [
+          "新能源",
+          3
+        ],
+        [
+          "气候适应",
+          3
+        ],
+        [
+          "水资源",
+          3
+        ],
+        [
+          "污染防治",
+          3
+        ],
+        [
+          "电力系统",
           3
         ],
         [
@@ -1052,14 +924,18 @@
         [
           "自然与生物多样性",
           3
+        ],
+        [
+          "高排放行业",
+          3
         ]
       ]
     },
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.08—12.08",
-      "copy": "过去30天词频基于 68 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.09—12.09",
+      "copy": "过去30天词频基于 60 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1071,15 +947,15 @@
         ],
         [
           "新能源",
-          7
-        ],
-        [
-          "人工智能",
           6
         ],
         [
           "能源转型",
           6
+        ],
+        [
+          "人工智能",
+          5
         ],
         [
           "碳与排放",
@@ -1106,12 +982,12 @@
           4
         ],
         [
-          "可再生能源",
+          "供应链与出海",
           4
         ],
         [
-          "供应链与出海",
-          4
+          "可再生能源",
+          3
         ],
         [
           "水资源",
@@ -1396,26 +1272,26 @@
   "sourceHealth": [
     {
       "source": "Federal Register",
-      "status": "ok",
-      "items": 24
+      "status": "error",
+      "message": "fetch failed"
     },
     {
       "source": "GOV.UK",
-      "status": "ok",
-      "items": 51
+      "status": "error",
+      "message": "fetch failed"
     },
     {
       "source": "Crossref",
-      "status": "ok",
-      "items": 44
+      "status": "error",
+      "message": "fetch failed"
     },
     {
       "source": "arXiv",
-      "status": "ok",
-      "items": 40
+      "status": "error",
+      "message": "fetch failed"
     }
   ],
-  "verifiedCandidateCount": 18,
+  "verifiedCandidateCount": 0,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
