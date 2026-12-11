@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T14:32:22.845Z",
-  "weekRange": "2026.12.03—12.10",
+  "updatedAt": "2026-12-11T15:13:35.722Z",
+  "weekRange": "2026.12.04—12.11",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -114,6 +114,24 @@
   ],
   "watchlist": [
     {
+      "id": "arxiv-arxiv-org-abs-2612-17130v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Geomechanical Behavior of Low-Modulus Epoxy Mortar for Wellbore Sealing: Extreme Plastic Flow and Constitutive Modeling",
+      "summary": "Permanent wellbore barriers in plug and abandonment (P&A) and carbon capture and storage (CCS) must accommodate downhole deformation without fracturing or leaking. However, conventional brittle cementitious materials tend to develop microcracking and debonding under complex downhole thermo-mechanical stresses. This study investigates the mechanical behavior,…",
+      "score": 7,
+      "publishedDate": "2026.12.10",
+      "eventDate": "2026.12.10",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.17130v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
       "id": "doi-10-1007-s43546-026-01625-4",
       "sector": "企业出海",
       "relevance": "直接 ESG",
@@ -193,40 +211,22 @@
       ]
     },
     {
-      "id": "doi-10-1007-s43621-026-05451-4",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Rethinking the link between ESG disclosure and external investment in environmental innovation",
-      "summary": "Abstract Despite increasing investor and business interest in environmental innovation, there is a lack of empirical research on the relationship between ESG disclosure and investment decisions specifically directed toward environmental innovation. We identified six main approaches based on different aspects of investment in environmental innovation and ESG…",
-      "score": 7,
-      "publishedDate": "2026.12.03",
-      "eventDate": "2026.12.03",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05451-4",
-      "tags": [
-        "披露监管",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05557-9",
+      "id": "arxiv-arxiv-org-abs-2612-16180v1",
       "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "From marketing efficiency to net sustainability value in the age of artificial intelligence",
-      "summary": "Abstract Artificial intelligence (AI) is increasingly embedded in marketing, but its sustainability value remains difficult to assess because evidence spans efficiency, consumer behaviour, communication, governance, labour, and infrastructure. This structured integrative review asks when AI-enabled marketing can be interpreted as creating net sustainability…",
-      "score": 7,
-      "publishedDate": "2026.12.03",
-      "eventDate": "2026.12.03",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05557-9",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+      "summary": "Purpose: Blockchain Technology (BT) is rapidly disrupting Information Systems (IS), yet the full scope of this digital transformation remains fragmented across the literature. Traditional manual reviews struggle to capture the breadth of this spread. This study aims to reveal the semantic landscape of BT-oriented Design Science Research (DSR) and identify th…",
+      "score": 6,
+      "publishedDate": "2026.12.10",
+      "eventDate": "2026.12.10",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.16180v1",
       "tags": [
         "人工智能",
         "供应链与出海",
-        "同行评审状态待核"
+        "预印本·非同行评审"
       ]
     },
     {
@@ -245,24 +245,6 @@
       "tags": [
         "能源转型",
         "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-15297v1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "工作论文",
-      "title": "Inclusive governance for language as digital public infrastructure: A case study of the proposed Kenya language corpus framework",
-      "summary": "The global artificial intelligence (AI) ecosystem is increasingly dependent on vast repositories of language data, yet the governance structures that oversee this data collection have remained persistently extractive, replicating long-standing patterns of colonial knowledge extraction to the detriment of linguistically diverse and historically marginalised c…",
-      "score": 6,
-      "publishedDate": "2026.12.09",
-      "eventDate": "2026.12.09",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.15297v1",
-      "tags": [
-        "人工智能",
         "预印本·非同行评审"
       ]
     },
@@ -338,9 +320,38 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
+    },
+    {
+      "id": "doi-10-1186-s42162-026-00718-6",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Sustainable transportation via hydrogen-enabled integrated energy systems and artificial intelligence: a systematic review",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.11",
+      "eventDate": "2026.12.11",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1186/s42162-026-00718-6",
+      "tags": [
+        "人工智能",
+        "能源转型",
+        "同行评审状态待核"
+      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1186-s42162-026-00718-6",
+      "date": "2026-12-11",
+      "terms": [
+        "人工智能",
+        "可再生能源",
+        "能源转型",
+        "学术研究"
+      ]
+    },
     {
       "id": "doi-10-1057-s41310-026-00444-1",
       "date": "2026-12-10",
@@ -348,6 +359,34 @@
         "企业出海",
         "政策监管",
         "气候披露"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-17130v1",
+      "date": "2026-12-10",
+      "terms": [
+        "新能源",
+        "碳与排放",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-16180v1",
+      "date": "2026-12-10",
+      "terms": [
+        "人工智能",
+        "数字化与数据",
+        "供应链与出海",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-3389-frsus-2026-2077589",
+      "date": "2026-12-10",
+      "terms": [
+        "人工智能",
+        "能源效率",
+        "学术研究"
       ]
     },
     {
@@ -376,15 +415,6 @@
       "terms": [
         "新能源",
         "能源转型",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-15297v1",
-      "date": "2026-12-09",
-      "terms": [
-        "人工智能",
-        "数字化与数据",
         "工作论文"
       ]
     },
@@ -941,26 +971,6 @@
         "政策监管",
         "能源转型"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-14207v1",
-      "date": "2026-11-10",
-      "terms": [
-        "新兴行业",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "period-www-iea-org-news-iea-launches-global-observatory-to-help-strengthen-ener",
-      "date": "2026-11-10",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "电力系统",
-        "气候风险",
-        "气候适应",
-        "绿色金融"
-      ]
     }
   ],
   "sectorInsights": [
@@ -987,31 +997,35 @@
     "week": {
       "label": "过去一周总结",
       "title": "新兴行业、企业出海、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.03—12.10",
+      "range": "2026.12.04—12.11",
       "copy": "过去7天当前保留 6 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "政策监管",
+          "人工智能",
           10
         ],
         [
-          "人工智能",
-          8
+          "工作论文",
+          10
         ],
         [
-          "工作论文",
-          8
+          "政策监管",
+          10
         ],
         [
           "新兴行业",
           7
         ],
         [
+          "气候风险",
+          6
+        ],
+        [
           "气候披露",
           6
         ],
         [
-          "气候风险",
+          "能源转型",
           6
         ],
         [
@@ -1019,15 +1033,19 @@
           5
         ],
         [
-          "能源转型",
-          4
+          "新能源",
+          5
         ],
         [
           "供应链与出海",
           4
         ],
         [
-          "新能源",
+          "可再生能源",
+          4
+        ],
+        [
+          "学术研究",
           4
         ],
         [
@@ -1037,10 +1055,6 @@
         [
           "自然与生物多样性",
           4
-        ],
-        [
-          "可再生能源",
-          3
         ],
         [
           "数字化与数据",
@@ -1067,7 +1081,7 @@
           3
         ],
         [
-          "绿色金融",
+          "碳与排放",
           3
         ],
         [
@@ -1083,8 +1097,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.10—12.10",
-      "copy": "过去30天词频基于 66 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.11—12.11",
+      "copy": "过去30天词频基于 67 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1095,6 +1109,10 @@
           7
         ],
         [
+          "人工智能",
+          6
+        ],
+        [
           "新能源",
           6
         ],
@@ -1103,20 +1121,20 @@
           6
         ],
         [
-          "人工智能",
-          6
+          "碳与排放",
+          5
         ],
         [
           "气候风险",
           5
         ],
         [
-          "碳与排放",
+          "高排放行业",
           5
         ],
         [
-          "高排放行业",
-          5
+          "供应链与出海",
+          4
         ],
         [
           "新兴行业",
@@ -1131,16 +1149,12 @@
           4
         ],
         [
-          "供应链与出海",
-          4
-        ],
-        [
           "企业出海",
           4
         ],
         [
           "可再生能源",
-          3
+          4
         ],
         [
           "气候披露",
@@ -1151,11 +1165,11 @@
           3
         ],
         [
-          "气候适应",
+          "污染防治",
           3
         ],
         [
-          "污染防治",
+          "能源效率",
           3
         ],
         [
@@ -1167,11 +1181,15 @@
           3
         ],
         [
-          "能源效率",
+          "气候适应",
           3
         ],
         [
           "区域环境治理",
+          2
+        ],
+        [
+          "学术研究",
           2
         ],
         [
@@ -1191,15 +1209,6 @@
   },
   "monthlyHighlights": [
     {
-      "date": "12.07",
-      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
-      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
-      "sector": "新能源",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
-      "score": 9
-    },
-    {
       "date": "12.10",
       "title": "Mandatory environmental, social and governance (ESG) disclosure and firm value in emerging markets: evidence from staggered adoption",
       "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
@@ -1207,6 +1216,15 @@
       "source": "Springer Science and Business Media LLC",
       "url": "https://doi.org/10.1057/s41310-026-00444-1",
       "score": 8
+    },
+    {
+      "date": "12.07",
+      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
+      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
+      "sector": "新能源",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
+      "score": 9
     },
     {
       "date": "12.01",
@@ -1422,17 +1440,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 28
+      "items": 16
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 45
+      "items": 43
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 38
+      "items": 36
     },
     {
       "source": "arXiv",
@@ -1440,7 +1458,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 14,
+  "verifiedCandidateCount": 11,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
