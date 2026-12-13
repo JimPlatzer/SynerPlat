@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T14:52:24.119Z",
-  "weekRange": "2026.12.05—12.12",
+  "updatedAt": "2026-12-13T13:31:58.165Z",
+  "weekRange": "2026.12.06—12.13",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -96,6 +96,44 @@
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1007-s43621-026-05611-6",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "Nonlinear effects of digitalization and renewable energy consumption on carbon emissions under institutional quality thresholds in Sub-Saharan Africa",
+      "summary": "Abstract Motivated by the United Nations Sustainable Development Goals (SDGs 7, 11, and 13), this study examined the role of institutional quality in conditioning the effects of digitalization and renewable energy consumption on carbon dioxide (CO 2 ) emissions in Sub-Saharan Africa (SSA) using a panel of 32 countries over the period 2002–2021. The analysis…",
+      "score": 7,
+      "publishedDate": "2026.12.13",
+      "eventDate": "2026.12.13",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05611-6",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05542-2",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Artificial intelligence augmented predictive business intelligence and sustainable supply chain performance in community pharmacies through decision making and inventory visibility",
+      "summary": "Abstract This study examines how AI-augmented predictive business intelligence capabilities (AAPBIC) relate to sustainable supply chain performance (SSCP) in community pharmacies. Drawing on the resource-based view, dynamic capabilities theory and information processing theory, AAPBIC is conceptualized as a formative-composite digital capability comprising d…",
+      "score": 7,
+      "publishedDate": "2026.12.13",
+      "eventDate": "2026.12.13",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05542-2",
+      "tags": [
+        "人工智能",
+        "供应链与出海",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-17130v1",
       "sector": "新能源",
@@ -283,45 +321,29 @@
         "人工智能",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02969-4",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Learning energy for sustainable learning with artificial intelligence in higher education",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.07",
-      "eventDate": "2026.12.07",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s44163-026-02969-4",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02934-1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Artificial intelligence and workforce transformation in environmental management and sustainability sector in Africa",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.05",
-      "eventDate": "2026.12.05",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s44163-026-02934-1",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s43621-026-05611-6",
+      "date": "2026-12-13",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "碳与排放",
+        "数字化与数据"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05542-2",
+      "date": "2026-12-13",
+      "terms": [
+        "人工智能",
+        "数字化与数据",
+        "供应链与出海"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05652-x",
       "date": "2026-12-12",
@@ -468,13 +490,6 @@
     {
       "id": "doi-10-1007-s44163-026-02969-4",
       "date": "2026-12-07",
-      "terms": [
-        "人工智能"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02934-1",
-      "date": "2026-12-05",
       "terms": [
         "人工智能"
       ]
@@ -901,49 +916,6 @@
         "碳与排放",
         "工作论文"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-foreign-secretary-speech-on-climate-security-",
-      "date": "2026-11-12",
-      "terms": [
-        "新兴行业",
-        "政策监管"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-16831v1",
-      "date": "2026-11-12",
-      "terms": [
-        "绿色金融",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-16789v1",
-      "date": "2026-11-12",
-      "terms": [
-        "人工智能",
-        "能源转型",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-16896v1",
-      "date": "2026-11-12",
-      "terms": [
-        "高排放行业",
-        "碳与排放",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-16752v1",
-      "date": "2026-11-12",
-      "terms": [
-        "高排放行业",
-        "政策监管",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
@@ -970,7 +942,7 @@
     "week": {
       "label": "过去一周总结",
       "title": "企业出海、新兴行业、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.05—12.12",
+      "range": "2026.12.06—12.13",
       "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
@@ -987,14 +959,22 @@
         ],
         [
           "新能源",
-          6
+          7
         ],
         [
           "能源转型",
-          6
+          7
         ],
         [
           "企业出海",
+          5
+        ],
+        [
+          "供应链与出海",
+          5
+        ],
+        [
+          "数字化与数据",
           5
         ],
         [
@@ -1006,7 +986,11 @@
           5
         ],
         [
-          "供应链与出海",
+          "碳与排放",
+          5
+        ],
+        [
+          "可再生能源",
           4
         ],
         [
@@ -1020,18 +1004,6 @@
         [
           "电力系统",
           4
-        ],
-        [
-          "碳与排放",
-          4
-        ],
-        [
-          "可再生能源",
-          3
-        ],
-        [
-          "数字化与数据",
-          3
         ],
         [
           "数据中心",
@@ -1062,8 +1034,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.12—12.12",
-      "copy": "过去30天词频基于 66 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.13—12.13",
+      "copy": "过去30天词频基于 62 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1074,39 +1046,39 @@
           7
         ],
         [
+          "新能源",
+          7
+        ],
+        [
+          "能源转型",
+          7
+        ],
+        [
           "人工智能",
           6
         ],
         [
-          "新能源",
-          6
-        ],
-        [
-          "能源转型",
-          6
-        ],
-        [
           "碳与排放",
-          5
+          6
         ],
         [
           "气候风险",
           5
         ],
         [
-          "高排放行业",
-          5
-        ],
-        [
           "供应链与出海",
-          4
+          5
         ],
         [
           "电力系统",
           4
         ],
         [
-          "绿色金融",
+          "高排放行业",
+          4
+        ],
+        [
+          "可再生能源",
           4
         ],
         [
@@ -1114,7 +1086,7 @@
           4
         ],
         [
-          "可再生能源",
+          "绿色金融",
           4
         ],
         [
@@ -1123,10 +1095,14 @@
         ],
         [
           "气候披露",
-          3
+          4
         ],
         [
           "水资源",
+          4
+        ],
+        [
+          "数字化与数据",
           3
         ],
         [
@@ -1151,19 +1127,15 @@
         ],
         [
           "区域环境治理",
-          2
+          3
         ],
         [
           "学术研究",
-          2
-        ],
-        [
-          "数字化与数据",
-          2
+          3
         ],
         [
           "网络安全",
-          2
+          3
         ],
         [
           "自然与林业",
@@ -1415,7 +1387,7 @@
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 31
+      "items": 30
     },
     {
       "source": "arXiv",
@@ -1423,7 +1395,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 11,
+  "verifiedCandidateCount": 12,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
