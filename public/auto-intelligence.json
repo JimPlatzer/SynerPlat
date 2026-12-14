@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:34:21.955Z",
+  "updatedAt": "2026-12-14T14:15:04.289Z",
   "weekRange": "2026.12.07—12.14",
   "monthLabel": "2026年12月",
   "stories": [
@@ -211,6 +211,23 @@
       ]
     },
     {
+      "id": "govuk-www-gov-uk-government-speeches-jake-richards-mp-human-rights-day-2026-sp",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Jake Richards MP Human Rights Day 2026 speech",
+      "summary": "Full text of a speech given by Jake Richards MP at BIHR's Human Rights Day conference 2026.",
+      "score": 6,
+      "publishedDate": "2026.12.14",
+      "eventDate": "2026.12.14",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/speeches/jake-richards-mp-human-rights-day-2026-speech",
+      "tags": [
+        "政策法规"
+      ]
+    },
+    {
       "id": "arxiv-arxiv-org-abs-2612-15343v1",
       "sector": "新能源",
       "relevance": "直接 ESG",
@@ -245,6 +262,24 @@
       "tags": [
         "人工智能",
         "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05422-9",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "The impact of renewable energy adoption and green innovation in manufacturing SMEs through the mediating role of energy efficiency",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.14",
+      "eventDate": "2026.12.14",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05422-9",
+      "tags": [
+        "能源转型",
+        "同行评审状态待核"
       ]
     },
     {
@@ -284,27 +319,27 @@
         "能源转型",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "doi-10-3389-frsus-2026-2077589",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Correction: Artificial intelligence for sustainability in fashion and clothing industry: a systematic review of design innovation, production efficiency, consumer engagement, and cultural heritage preservation",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.10",
-      "eventDate": "2026.12.10",
-      "dateNote": "论文发表",
-      "source": "Frontiers Media SA",
-      "url": "https://doi.org/10.3389/frsus.2026.2077589",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "govuk-www-gov-uk-government-speeches-jake-richards-mp-human-rights-day-2026-sp",
+      "date": "2026-12-14",
+      "terms": [
+        "新兴行业",
+        "政策监管"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05422-9",
+      "date": "2026-12-14",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "能源效率"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05611-6",
       "date": "2026-12-13",
@@ -456,6 +491,13 @@
         "气候披露",
         "水资源",
         "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44163-026-02969-4",
+      "date": "2026-12-07",
+      "terms": [
+        "人工智能"
       ]
     },
     {
@@ -869,7 +911,7 @@
       "label": "过去一周总结",
       "title": "企业出海、新兴行业、新能源构成过去七日的主要行业信号",
       "range": "2026.12.07—12.14",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "政策监管",
@@ -889,10 +931,18 @@
         ],
         [
           "工作论文",
-          7
+          6
         ],
         [
           "企业出海",
+          5
+        ],
+        [
+          "可再生能源",
+          5
+        ],
+        [
+          "新兴行业",
           5
         ],
         [
@@ -912,10 +962,6 @@
           4
         ],
         [
-          "可再生能源",
-          4
-        ],
-        [
           "学术研究",
           4
         ],
@@ -924,11 +970,11 @@
           4
         ],
         [
-          "新兴行业",
+          "电力系统",
           4
         ],
         [
-          "电力系统",
+          "能源效率",
           4
         ],
         [
@@ -948,10 +994,6 @@
           3
         ],
         [
-          "能源效率",
-          3
-        ],
-        [
           "自然与生物多样性",
           3
         ]
@@ -961,7 +1003,7 @@
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
       "range": "2026.11.14—12.14",
-      "copy": "过去30天词频基于 56 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "copy": "过去30天词频基于 59 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -981,7 +1023,7 @@
         ],
         [
           "人工智能",
-          6
+          7
         ],
         [
           "碳与排放",
@@ -1000,15 +1042,15 @@
           5
         ],
         [
+          "可再生能源",
+          5
+        ],
+        [
           "电力系统",
           5
         ],
         [
           "企业出海",
-          4
-        ],
-        [
-          "可再生能源",
           4
         ],
         [
@@ -1028,11 +1070,11 @@
           4
         ],
         [
-          "污染防治",
-          3
+          "能源效率",
+          4
         ],
         [
-          "能源效率",
+          "污染防治",
           3
         ],
         [
@@ -1302,26 +1344,26 @@
   "sourceHealth": [
     {
       "source": "Federal Register",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 19
     },
     {
       "source": "GOV.UK",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 43
     },
     {
       "source": "Crossref",
-      "status": "error",
-      "message": "fetch failed"
+      "status": "ok",
+      "items": 37
     },
     {
       "source": "arXiv",
       "status": "error",
-      "message": "fetch failed"
+      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612070000%20TO%20202612142359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
     }
   ],
-  "verifiedCandidateCount": 0,
+  "verifiedCandidateCount": 11,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
