@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T14:15:04.289Z",
-  "weekRange": "2026.12.07—12.14",
+  "updatedAt": "2026-12-15T19:36:11.106Z",
+  "weekRange": "2026.12.08—12.15",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -75,27 +75,46 @@
         "气候与碳",
         "政策法规"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-south-africas-energy-transition-gains-momentu",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "South Africa’s energy transition gains momentum with US$7.36 billion allocation",
-      "summary": "South Africa’s Just Energy Transition moves into delivery, with US$14.3 billion pledged to support infrastructure, jobs and communities.",
-      "score": 9,
-      "publishedDate": "2026.12.07",
-      "eventDate": "2026.12.07",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
-      "tags": [
-        "能源转型",
-        "政策法规"
-      ]
     }
   ],
   "watchlist": [
+    {
+      "id": "arxiv-arxiv-org-abs-2612-22748v1",
+      "sector": "高排放行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
+      "summary": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources significantly contribute to global warming and climate change. Therefore, regular monitoring and assessment of carbon output are crucial for achieving sustainable goal…",
+      "score": 7,
+      "publishedDate": "2026.12.14",
+      "eventDate": "2026.12.14",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.22748v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-22546v1",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Reconstructing Corporate Climate Disclosure Scores from Public Rules and Coarse Labels",
+      "summary": "Carbon Disclosure Project (CDP) operates the world's largest corporate environmental disclosure system, and its climate scores, which assess self-reported disclosures and climate management practices, inform investment and procurement decisions. Each score involves hundreds of interdependent criteria across four ordered levels. Automating this process presen…",
+      "score": 7,
+      "publishedDate": "2026.12.14",
+      "eventDate": "2026.12.14",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.22546v1",
+      "tags": [
+        "气候与碳",
+        "披露监管",
+        "预印本·非同行评审"
+      ]
+    },
     {
       "id": "doi-10-1007-s43621-026-05611-6",
       "sector": "新能源",
@@ -149,64 +168,6 @@
       "url": "http://arxiv.org/abs/2612.17130v1",
       "tags": [
         "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43546-026-01625-4",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Climate risk exposure, ESG disclosure, and mutual fund performance: evidence from an Indian mutual fund panel (2016–2023)",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 7,
-      "publishedDate": "2026.12.07",
-      "eventDate": "2026.12.07",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43546-026-01625-4",
-      "tags": [
-        "气候与碳",
-        "披露监管",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02962-x",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "A Hybrid artificial intelligence framework for climate risk prediction and adaptive resilience planning in Papua New Guinea",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 7,
-      "publishedDate": "2026.12.07",
-      "eventDate": "2026.12.07",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s44163-026-02962-x",
-      "tags": [
-        "人工智能",
-        "气候与碳",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-11647v1",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "工作论文",
-      "title": "Every Liter Has a ZIP Code: A Spatiotemporal Assessment of U.S. Data Center Water Consumption Across Subwatersheds",
-      "summary": "The rapid growth of AI has increased data center water consumption, both onsite for cooling and offsite at the power plants that generate data center electricity. Existing estimates of data center water consumption are typically national or regional annual totals, yet water is a local and seasonal resource with limited fungibility: it flows in one direction…",
-      "score": 7,
-      "publishedDate": "2026.12.07",
-      "eventDate": "2026.12.07",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.11647v1",
-      "tags": [
-        "人工智能",
-        "气候与碳",
-        "披露监管",
         "预印本·非同行评审"
       ]
     },
@@ -319,6 +280,24 @@
         "能源转型",
         "同行评审状态待核"
       ]
+    },
+    {
+      "id": "doi-10-3389-frsus-2026-2077589",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Correction: Artificial intelligence for sustainability in fashion and clothing industry: a systematic review of design innovation, production efficiency, consumer engagement, and cultural heritage preservation",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.10",
+      "eventDate": "2026.12.10",
+      "dateNote": "论文发表",
+      "source": "Frontiers Media SA",
+      "url": "https://doi.org/10.3389/frsus.2026.2077589",
+      "tags": [
+        "人工智能",
+        "同行评审状态待核"
+      ]
     }
   ],
   "keywordEvents": [
@@ -338,6 +317,29 @@
         "可再生能源",
         "能源转型",
         "能源效率"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-22748v1",
+      "date": "2026-12-14",
+      "terms": [
+        "高排放行业",
+        "政策监管",
+        "气候风险",
+        "碳与排放",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-22546v1",
+      "date": "2026-12-14",
+      "terms": [
+        "企业出海",
+        "政策监管",
+        "碳与排放",
+        "气候披露",
+        "绿色金融",
+        "工作论文"
       ]
     },
     {
@@ -454,30 +456,12 @@
       ]
     },
     {
-      "id": "doi-10-1007-s43546-026-01625-4",
-      "date": "2026-12-07",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "气候风险",
-        "气候披露"
-      ]
-    },
-    {
       "id": "govuk-www-gov-uk-government-news-south-africas-energy-transition-gains-momentu",
       "date": "2026-12-07",
       "terms": [
         "新能源",
         "政策监管",
         "能源转型"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02962-x",
-      "date": "2026-12-07",
-      "terms": [
-        "人工智能",
-        "气候风险"
       ]
     },
     {
@@ -491,13 +475,6 @@
         "气候披露",
         "水资源",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s44163-026-02969-4",
-      "date": "2026-12-07",
-      "terms": [
-        "人工智能"
       ]
     },
     {
@@ -898,31 +875,29 @@
       "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       2,
       "→"
-    ],
-    [
-      "新能源",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
     ]
   ],
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、新兴行业、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.07—12.14",
-      "copy": "过去7天当前保留 5 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海、新兴行业构成过去七日的主要行业信号",
+      "range": "2026.12.08—12.15",
+      "copy": "过去7天当前保留 4 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "政策监管",
           10
         ],
         [
-          "人工智能",
-          9
+          "工作论文",
+          8
         ],
         [
           "新能源",
+          8
+        ],
+        [
+          "碳与排放",
           8
         ],
         [
@@ -930,8 +905,8 @@
           8
         ],
         [
-          "工作论文",
-          6
+          "人工智能",
+          7
         ],
         [
           "企业出海",
@@ -943,18 +918,6 @@
         ],
         [
           "新兴行业",
-          5
-        ],
-        [
-          "气候披露",
-          5
-        ],
-        [
-          "气候风险",
-          5
-        ],
-        [
-          "碳与排放",
           5
         ],
         [
@@ -970,7 +933,11 @@
           4
         ],
         [
-          "电力系统",
+          "气候披露",
+          4
+        ],
+        [
+          "气候风险",
           4
         ],
         [
@@ -978,15 +945,15 @@
           4
         ],
         [
-          "数据中心",
-          3
-        ],
-        [
           "气候适应",
           3
         ],
         [
-          "水资源",
+          "电力系统",
+          3
+        ],
+        [
+          "绿色金融",
           3
         ],
         [
@@ -996,14 +963,18 @@
         [
           "自然与生物多样性",
           3
+        ],
+        [
+          "高排放行业",
+          3
         ]
       ]
     },
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.14—12.14",
-      "copy": "过去30天词频基于 59 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.15—12.15",
+      "copy": "过去30天词频基于 58 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -1022,19 +993,15 @@
           7
         ],
         [
-          "人工智能",
-          7
-        ],
-        [
           "碳与排放",
           6
         ],
         [
-          "气候风险",
+          "人工智能",
           6
         ],
         [
-          "供应链与出海",
+          "气候风险",
           5
         ],
         [
@@ -1042,12 +1009,16 @@
           5
         ],
         [
-          "可再生能源",
+          "供应链与出海",
           5
         ],
         [
+          "可再生能源",
+          4
+        ],
+        [
           "电力系统",
-          5
+          4
         ],
         [
           "企业出海",
@@ -1055,6 +1026,10 @@
         ],
         [
           "新兴行业",
+          4
+        ],
+        [
+          "绿色金融",
           4
         ],
         [
@@ -1066,12 +1041,8 @@
           4
         ],
         [
-          "绿色金融",
-          4
-        ],
-        [
           "能源效率",
-          4
+          3
         ],
         [
           "污染防治",
@@ -1345,7 +1316,7 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 19
+      "items": 21
     },
     {
       "source": "GOV.UK",
@@ -1355,15 +1326,15 @@
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 37
+      "items": 35
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612070000%20TO%20202612142359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
+      "status": "ok",
+      "items": 40
     }
   ],
-  "verifiedCandidateCount": 11,
+  "verifiedCandidateCount": 10,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
