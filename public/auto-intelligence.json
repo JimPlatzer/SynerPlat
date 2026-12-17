@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T11:47:17.638Z",
-  "weekRange": "2026.12.09—12.16",
+  "updatedAt": "2026-12-17T05:57:46.579Z",
+  "weekRange": "2026.12.10—12.17",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -20,46 +20,27 @@
         "披露监管",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-colombia-and-the-uk-renew-partnership-for-sus",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "Colombia and the UK renew Partnership for Sustainable Growth",
-      "summary": "The UK and Colombia have renewed their Partnership reaffirming their commitment to tackling climate change, protecting nature and promoting economic development",
-      "score": 6,
-      "publishedDate": "2026.12.09",
-      "eventDate": "2026.12.09",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/colombia-and-the-uk-renew-partnership-for-sustainable-growth",
-      "tags": [
-        "气候与碳",
-        "自然与生物多样性",
-        "政策法规"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-mod-works-with-industry-to-ensure-supply-chai",
-      "sector": "企业出海",
-      "relevance": "直接 ESG",
-      "event": "政策监管",
-      "title": "MOD works with industry to ensure supply chain is cyber secure",
-      "summary": "Experts are encouraging more suppliers to engage with the Defence Cyber Certification (DCC) scheme.",
-      "score": 6,
-      "publishedDate": "2026.12.09",
-      "eventDate": "2026.12.09",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/mod-works-with-industry-to-ensure-supply-chain-is-cyber-secure",
-      "tags": [
-        "供应链与出海",
-        "政策法规"
-      ]
     }
   ],
   "watchlist": [
+    {
+      "id": "doi-10-1007-s43621-026-05682-5",
+      "sector": "企业出海",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "ESG disclosure and the gap between governance-predicted and verified sustainability outcomes in 20 African capital markets",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 7,
+      "publishedDate": "2026.12.17",
+      "eventDate": "2026.12.17",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05682-5",
+      "tags": [
+        "披露监管",
+        "同行评审状态待核"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-22748v1",
       "sector": "高排放行业",
@@ -171,25 +152,6 @@
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2612-15343v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "The impact of technology nonlinearities on capacity expansion models and a tractable linear formulation",
-      "summary": "Capacity expansion models (CEMs) typically use linear technology representations to remain computationally tractable, neglecting nonlinear operating characteristics. We quantify how this simplification affects planning and dispatch decisions, examine interactions between technology representations, and present methods for including nonlinear detail while kee…",
-      "score": 6,
-      "publishedDate": "2026.12.09",
-      "eventDate": "2026.12.09",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.15343v1",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
       "id": "doi-10-1007-s43621-026-05422-9",
       "sector": "新能源",
       "relevance": "直接 ESG",
@@ -265,6 +227,15 @@
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1007-s43621-026-05682-5",
+      "date": "2026-12-17",
+      "terms": [
+        "企业出海",
+        "政策监管",
+        "气候披露"
+      ]
+    },
     {
       "id": "govuk-www-gov-uk-government-speeches-jake-richards-mp-human-rights-day-2026-sp",
       "date": "2026-12-14",
@@ -371,26 +342,6 @@
         "人工智能",
         "能源效率",
         "学术研究"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-colombia-and-the-uk-renew-partnership-for-sus",
-      "date": "2026-12-09",
-      "terms": [
-        "新兴行业",
-        "政策监管",
-        "气候风险",
-        "自然与生物多样性"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-mod-works-with-industry-to-ensure-supply-chai",
-      "date": "2026-12-09",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "网络安全",
-        "供应链与出海"
       ]
     },
     {
@@ -777,56 +728,11 @@
         "绿色金融",
         "工作论文"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-uk-leads-international-cooperation-on-sustain",
-      "date": "2026-11-16",
-      "terms": [
-        "企业出海",
-        "政策监管",
-        "碳与排放",
-        "供应链与出海",
-        "绿色金融"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-04956-2",
-      "date": "2026-11-16",
-      "terms": [
-        "人工智能",
-        "能源效率",
-        "污染防治"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-20921v1",
-      "date": "2026-11-16",
-      "terms": [
-        "新兴行业",
-        "气候风险",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-20830v1",
-      "date": "2026-11-16",
-      "terms": [
-        "人工智能",
-        "数据中心",
-        "碳与排放",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
     [
       "企业出海",
-      "过去七日保留 2 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      2,
-      "→"
-    ],
-    [
-      "新兴行业",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -835,45 +741,45 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "企业出海、新兴行业构成过去七日的主要行业信号",
-      "range": "2026.12.09—12.16",
-      "copy": "过去7天当前保留 3 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "企业出海构成过去七日的主要行业信号",
+      "range": "2026.12.10—12.17",
+      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 11 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "政策监管",
           10
         ],
         [
-          "新能源",
-          9
+          "碳与排放",
+          10
         ],
         [
-          "碳与排放",
-          9
+          "新能源",
+          8
         ],
         [
           "能源转型",
-          9
+          8
+        ],
+        [
+          "人工智能",
+          7
+        ],
+        [
+          "企业出海",
+          7
+        ],
+        [
+          "可再生能源",
+          7
         ],
         [
           "工作论文",
           7
         ],
         [
-          "人工智能",
-          6
-        ],
-        [
-          "企业出海",
-          6
-        ],
-        [
-          "可再生能源",
-          6
-        ],
-        [
-          "供应链与出海",
-          5
+          "气候披露",
+          7
         ],
         [
           "学术研究",
@@ -884,48 +790,40 @@
           5
         ],
         [
-          "新兴行业",
-          5
-        ],
-        [
-          "气候披露",
-          5
-        ],
-        [
-          "气候风险",
-          5
-        ],
-        [
           "能源效率",
           5
         ],
         [
+          "供应链与出海",
+          4
+        ],
+        [
+          "新兴行业",
+          4
+        ],
+        [
+          "气候风险",
+          4
+        ],
+        [
           "电力系统",
-          3
+          4
         ],
         [
           "绿色金融",
-          3
-        ],
-        [
-          "网络安全",
-          3
-        ],
-        [
-          "自然与生物多样性",
-          3
+          4
         ],
         [
           "高排放行业",
-          3
+          4
         ]
       ]
     },
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.16—12.16",
-      "copy": "过去30天词频基于 57 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.17—12.17",
+      "copy": "过去30天词频基于 52 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -933,7 +831,7 @@
         ],
         [
           "政策监管",
-          8
+          7
         ],
         [
           "新能源",
@@ -952,27 +850,35 @@
           6
         ],
         [
-          "气候风险",
-          5
-        ],
-        [
           "高排放行业",
           5
         ],
         [
-          "供应链与出海",
+          "可再生能源",
           5
         ],
         [
-          "可再生能源",
-          4
+          "气候风险",
+          5
         ],
         [
           "电力系统",
+          5
+        ],
+        [
+          "供应链与出海",
+          4
+        ],
+        [
+          "气候披露",
           4
         ],
         [
           "企业出海",
+          4
+        ],
+        [
+          "水资源",
           4
         ],
         [
@@ -981,18 +887,14 @@
         ],
         [
           "新兴行业",
-          4
-        ],
-        [
-          "气候披露",
-          4
-        ],
-        [
-          "水资源",
-          4
+          3
         ],
         [
           "能源效率",
+          3
+        ],
+        [
+          "数字化与数据",
           3
         ],
         [
@@ -1004,14 +906,6 @@
           3
         ],
         [
-          "数字化与数据",
-          3
-        ],
-        [
-          "数据中心",
-          3
-        ],
-        [
           "区域环境治理",
           3
         ],
@@ -1020,12 +914,16 @@
           3
         ],
         [
+          "数据中心",
+          3
+        ],
+        [
           "气候适应",
           3
         ],
         [
           "网络安全",
-          3
+          2
         ],
         [
           "自然与林业",
@@ -1267,7 +1165,7 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 19
+      "items": 13
     },
     {
       "source": "GOV.UK",
@@ -1277,12 +1175,12 @@
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 38
+      "items": 30
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612090000%20TO%20202612162359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
+      "status": "ok",
+      "items": 40
     }
   ],
   "verifiedCandidateCount": 8,
