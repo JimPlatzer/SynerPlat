@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:36:59.738Z",
+  "updatedAt": "2026-12-20T05:08:09.534Z",
   "weekRange": "2026.12.13—12.20",
   "monthLabel": "2026年12月",
   "stories": [],
@@ -1184,7 +1184,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 8,
+  "verifiedCandidateCount": 9,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
