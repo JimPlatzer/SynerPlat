@@ -1,8 +1,45 @@
 {
-  "updatedAt": "2026-12-22T06:48:02.691Z",
-  "weekRange": "2026.12.15—12.22",
+  "updatedAt": "2026-12-23T04:20:20.028Z",
+  "weekRange": "2026.12.16—12.23",
   "monthLabel": "2026年12月",
-  "stories": [],
+  "stories": [
+    {
+      "id": "govuk-www-gov-uk-government-news-fosse-green-energy-development-consent-decisi",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "政策监管",
+      "title": "Fosse Green Energy development consent decision announced",
+      "summary": "The Fosse Green Energy DCO application has today been granted development consent by the Department for Energy Security and Net Zero.",
+      "score": 6,
+      "publishedDate": "2026.12.22",
+      "eventDate": "2026.12.22",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/fosse-green-energy-development-consent-decision-announced",
+      "tags": [
+        "气候与碳",
+        "政策法规"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-pm-chairs-first-cabinet-committee-on-artifici",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "政策监管",
+      "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "summary": "The Prime Minister chaired the first meeting of the Cabinet Committee on Artificial Intelligence yesterday.",
+      "score": 6,
+      "publishedDate": "2026.12.22",
+      "eventDate": "2026.12.22",
+      "dateNote": "发布",
+      "source": "UK Government",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "tags": [
+        "人工智能",
+        "政策法规"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "id": "doi-10-1007-s43621-026-05682-5",
@@ -153,27 +190,26 @@
         "能源转型",
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "doi-10-1093-iec-abbag002",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "A new interdisciplinary forum for energy, chemistry, and artificial intelligence",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.15",
-      "eventDate": "2026.12.15",
-      "dateNote": "论文发表",
-      "source": "Oxford University Press (OUP)",
-      "url": "https://doi.org/10.1093/iec/abbag002",
-      "tags": [
-        "人工智能",
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "govuk-www-gov-uk-government-news-fosse-green-energy-development-consent-decisi",
+      "date": "2026-12-22",
+      "terms": [
+        "新能源",
+        "政策监管",
+        "碳与排放"
+      ]
+    },
+    {
+      "id": "govuk-www-gov-uk-government-news-pm-chairs-first-cabinet-committee-on-artifici",
+      "date": "2026-12-22",
+      "terms": [
+        "人工智能",
+        "政策监管"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-33971v1",
       "date": "2026-12-21",
@@ -253,13 +289,6 @@
         "碳与排放",
         "自然与生物多样性",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-1093-iec-abbag002",
-      "date": "2026-12-15",
-      "terms": [
-        "人工智能"
       ]
     },
     {
@@ -644,7 +673,13 @@
   ],
   "sectorInsights": [
     [
-      "企业出海",
+      "人工智能",
+      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
+      1,
+      "→"
+    ],
+    [
+      "新能源",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -653,17 +688,17 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "过去七日暂无达到重大性门槛的新条目",
-      "range": "2026.12.15—12.22",
-      "copy": "过去7天当前保留 0 条达到主门槛的重大动态，并展示 9 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "人工智能、新能源构成过去七日的主要行业信号",
+      "range": "2026.12.16—12.23",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 8 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "能源转型",
+          "新能源",
           10
         ],
         [
-          "新能源",
-          9
+          "能源转型",
+          10
         ],
         [
           "工作论文",
@@ -678,11 +713,15 @@
           6
         ],
         [
-          "电力系统",
-          5
+          "政策监管",
+          6
         ],
         [
           "碳与排放",
+          6
+        ],
+        [
+          "电力系统",
           5
         ],
         [
@@ -699,10 +738,6 @@
         ],
         [
           "干旱与土地",
-          3
-        ],
-        [
-          "政策监管",
           3
         ],
         [
@@ -726,31 +761,31 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.22—12.22",
-      "copy": "过去30天词频基于 48 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.23—12.23",
+      "copy": "过去30天词频基于 49 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
           10
         ],
         [
-          "能源转型",
-          7
-        ],
-        [
           "新能源",
           7
         ],
         [
+          "能源转型",
+          7
+        ],
+        [
           "政策监管",
+          7
+        ],
+        [
+          "碳与排放",
           6
         ],
         [
           "人工智能",
-          5
-        ],
-        [
-          "碳与排放",
           5
         ],
         [
@@ -1077,25 +1112,25 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 9
+      "items": 8
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 49
+      "items": 48
     },
     {
       "source": "Crossref",
-      "status": "ok",
-      "items": 30
+      "status": "error",
+      "message": "The operation was aborted due to timeout"
     },
     {
       "source": "arXiv",
-      "status": "ok",
-      "items": 40
+      "status": "error",
+      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612160000%20TO%20202612232359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
     }
   ],
-  "verifiedCandidateCount": 6,
+  "verifiedCandidateCount": 2,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
