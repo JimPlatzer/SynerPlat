@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:20:20.028Z",
+  "updatedAt": "2026-12-23T06:06:43.216Z",
   "weekRange": "2026.12.16—12.23",
   "monthLabel": "2026年12月",
   "stories": [
@@ -136,6 +136,42 @@
       ]
     },
     {
+      "id": "doi-10-1038-s41559-026-03272-2",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "A renewable energy transition that protects biodiversity is feasible and affordable",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.22",
+      "eventDate": "2026.12.22",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1038/s41559-026-03272-2",
+      "tags": [
+        "能源转型",
+        "自然与生物多样性",
+        "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05572-w",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "学术研究",
+      "title": "CSR committee and CSR awards in the context of sustainability strategies and ESG performance",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2026.12.22",
+      "eventDate": "2026.12.22",
+      "dateNote": "论文发表",
+      "source": "Springer Science and Business Media LLC",
+      "url": "https://doi.org/10.1007/s43621-026-05572-w",
+      "tags": [
+        "同行评审状态待核"
+      ]
+    },
+    {
       "id": "doi-10-1038-s41558-026-02812-9",
       "sector": "人工智能",
       "relevance": "间接 ESG",
@@ -208,6 +244,23 @@
       "terms": [
         "人工智能",
         "政策监管"
+      ]
+    },
+    {
+      "id": "doi-10-1038-s41559-026-03272-2",
+      "date": "2026-12-22",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "自然与生物多样性"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s43621-026-05572-w",
+      "date": "2026-12-22",
+      "terms": [
+        "新兴行业"
       ]
     },
     {
@@ -690,7 +743,7 @@
       "label": "过去一周总结",
       "title": "人工智能、新能源构成过去七日的主要行业信号",
       "range": "2026.12.16—12.23",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 8 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "新能源",
@@ -701,28 +754,32 @@
           10
         ],
         [
+          "可再生能源",
+          7
+        ],
+        [
           "工作论文",
           7
         ],
         [
           "人工智能",
-          6
-        ],
-        [
-          "可再生能源",
-          6
+          5
         ],
         [
           "政策监管",
-          6
+          5
         ],
         [
           "碳与排放",
-          6
+          5
         ],
         [
           "电力系统",
-          5
+          4
+        ],
+        [
+          "自然与生物多样性",
+          4
         ],
         [
           "企业出海",
@@ -745,15 +802,15 @@
           3
         ],
         [
+          "新兴行业",
+          3
+        ],
+        [
           "气候披露",
           3
         ],
         [
           "网络安全",
-          3
-        ],
-        [
-          "自然与生物多样性",
           3
         ]
       ]
@@ -762,7 +819,7 @@
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
       "range": "2026.11.23—12.23",
-      "copy": "过去30天词频基于 49 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "copy": "过去30天词频基于 51 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -794,7 +851,7 @@
         ],
         [
           "可再生能源",
-          4
+          5
         ],
         [
           "气候风险",
@@ -821,11 +878,15 @@
           4
         ],
         [
-          "绿色金融",
+          "自然与生物多样性",
+          4
+        ],
+        [
+          "新兴行业",
           3
         ],
         [
-          "自然与生物多样性",
+          "绿色金融",
           3
         ],
         [
@@ -834,10 +895,6 @@
         ],
         [
           "数据中心",
-          3
-        ],
-        [
-          "新兴行业",
           3
         ],
         [
@@ -1121,8 +1178,8 @@
     },
     {
       "source": "Crossref",
-      "status": "error",
-      "message": "The operation was aborted due to timeout"
+      "status": "ok",
+      "items": 31
     },
     {
       "source": "arXiv",
@@ -1130,7 +1187,7 @@
       "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612160000%20TO%20202612232359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
     }
   ],
-  "verifiedCandidateCount": 2,
+  "verifiedCandidateCount": 8,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
