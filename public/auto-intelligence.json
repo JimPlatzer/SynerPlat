@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T06:06:43.216Z",
-  "weekRange": "2026.12.16—12.23",
+  "updatedAt": "2026-12-24T06:12:51.563Z",
+  "weekRange": "2026.12.17—12.24",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -57,6 +57,43 @@
       "tags": [
         "披露监管",
         "同行评审状态待核"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-38744v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure",
+      "summary": "While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without compromising supply reliability. However, the decarbonization of hydrogen supply is constrained by process requirements that rarely align with…",
+      "score": 6,
+      "publishedDate": "2026.12.23",
+      "eventDate": "2026.12.23",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.38744v1",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-38722v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Robust Operator Learning under Realistic Noise",
+      "summary": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental inter…",
+      "score": 6,
+      "publishedDate": "2026.12.23",
+      "eventDate": "2026.12.23",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.38722v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
       ]
     },
     {
@@ -230,6 +267,25 @@
   ],
   "keywordEvents": [
     {
+      "id": "arxiv-arxiv-org-abs-2612-38744v1",
+      "date": "2026-12-23",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "碳与排放",
+        "工作论文"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-38722v1",
+      "date": "2026-12-23",
+      "terms": [
+        "新能源",
+        "工作论文"
+      ]
+    },
+    {
       "id": "govuk-www-gov-uk-government-news-fosse-green-energy-development-consent-decisi",
       "date": "2026-12-22",
       "terms": [
@@ -342,6 +398,15 @@
         "碳与排放",
         "自然与生物多样性",
         "工作论文"
+      ]
+    },
+    {
+      "id": "doi-10-1007-s44289-026-00197-3",
+      "date": "2026-12-17",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "气候适应"
       ]
     },
     {
@@ -713,15 +778,6 @@
         "供应链与出海",
         "自然与生物多样性"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-30423v1",
-      "date": "2026-11-23",
-      "terms": [
-        "高排放行业",
-        "碳与排放",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
@@ -742,8 +798,8 @@
     "week": {
       "label": "过去一周总结",
       "title": "人工智能、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.16—12.23",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.12.17—12.24",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 12 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "新能源",
@@ -751,7 +807,7 @@
         ],
         [
           "能源转型",
-          10
+          8
         ],
         [
           "可再生能源",
@@ -762,16 +818,16 @@
           7
         ],
         [
-          "人工智能",
+          "碳与排放",
           5
+        ],
+        [
+          "人工智能",
+          4
         ],
         [
           "政策监管",
-          5
-        ],
-        [
-          "碳与排放",
-          5
+          4
         ],
         [
           "电力系统",
@@ -810,6 +866,10 @@
           3
         ],
         [
+          "气候适应",
+          3
+        ],
+        [
           "网络安全",
           3
         ]
@@ -818,8 +878,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.23—12.23",
-      "copy": "过去30天词频基于 51 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.24—12.24",
+      "copy": "过去30天词频基于 53 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -827,7 +887,7 @@
         ],
         [
           "新能源",
-          7
+          8
         ],
         [
           "能源转型",
@@ -835,7 +895,7 @@
         ],
         [
           "政策监管",
-          7
+          6
         ],
         [
           "碳与排放",
@@ -846,11 +906,11 @@
           5
         ],
         [
-          "高排放行业",
+          "可再生能源",
           5
         ],
         [
-          "可再生能源",
+          "高排放行业",
           5
         ],
         [
@@ -871,15 +931,15 @@
         ],
         [
           "企业出海",
-          4
+          3
         ],
         [
           "水资源",
-          4
+          3
         ],
         [
           "自然与生物多样性",
-          4
+          3
         ],
         [
           "新兴行业",
@@ -906,6 +966,10 @@
           3
         ],
         [
+          "气候适应",
+          3
+        ],
+        [
           "网络安全",
           3
         ],
@@ -919,10 +983,6 @@
         ],
         [
           "干旱与土地",
-          2
-        ],
-        [
-          "气候适应",
           2
         ],
         [
@@ -1169,25 +1229,25 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 8
+      "items": 12
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 48
+      "items": 46
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 31
+      "items": 33
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612160000%20TO%20202612232359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
+      "status": "ok",
+      "items": 40
     }
   ],
-  "verifiedCandidateCount": 8,
+  "verifiedCandidateCount": 11,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
