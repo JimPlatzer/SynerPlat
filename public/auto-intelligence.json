@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:32:10.732Z",
+  "updatedAt": "2026-12-25T06:09:18.541Z",
   "weekRange": "2026.12.18—12.25",
   "monthLabel": "2026年12月",
   "stories": [
@@ -41,6 +41,24 @@
     }
   ],
   "watchlist": [
+    {
+      "id": "arxiv-arxiv-org-abs-2612-41081v1",
+      "sector": "新兴行业",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent speckle noise, large within-class and small between-class variance in backscattering from glacier facies…",
+      "score": 6,
+      "publishedDate": "2026.12.24",
+      "eventDate": "2026.12.24",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.41081v1",
+      "tags": [
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-38744v1",
       "sector": "新能源",
@@ -209,6 +227,15 @@
     }
   ],
   "keywordEvents": [
+    {
+      "id": "arxiv-arxiv-org-abs-2612-41081v1",
+      "date": "2026-12-24",
+      "terms": [
+        "新兴行业",
+        "气候风险",
+        "工作论文"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-38744v1",
       "date": "2026-12-23",
@@ -696,7 +723,7 @@
       "label": "过去一周总结",
       "title": "人工智能、新能源构成过去七日的主要行业信号",
       "range": "2026.12.18—12.25",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 9 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "新能源",
@@ -712,7 +739,7 @@
         ],
         [
           "工作论文",
-          6
+          7
         ],
         [
           "碳与排放",
@@ -727,6 +754,10 @@
           4
         ],
         [
+          "新兴行业",
+          4
+        ],
+        [
           "关键矿产",
           3
         ],
@@ -735,7 +766,7 @@
           3
         ],
         [
-          "新兴行业",
+          "气候风险",
           3
         ],
         [
@@ -752,7 +783,7 @@
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
       "range": "2026.11.25—12.25",
-      "copy": "过去30天词频基于 48 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "copy": "过去30天词频基于 49 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -776,7 +807,7 @@
         ],
         [
           "人工智能",
-          6
+          5
         ],
         [
           "可再生能源",
@@ -784,7 +815,11 @@
         ],
         [
           "电力系统",
-          5
+          4
+        ],
+        [
+          "气候风险",
+          4
         ],
         [
           "高排放行业",
@@ -795,7 +830,7 @@
           4
         ],
         [
-          "气候风险",
+          "新兴行业",
           4
         ],
         [
@@ -804,10 +839,6 @@
         ],
         [
           "企业出海",
-          3
-        ],
-        [
-          "新兴行业",
           3
         ],
         [
@@ -1112,15 +1143,15 @@
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 31
+      "items": 32
     },
     {
       "source": "arXiv",
-      "status": "error",
-      "message": "429 https://export.arxiv.org/api/query?search_query=submittedDate%3A%5B202612180000%20TO%20202612252359%5D%20AND%20(all%3Aclimate%20OR%20all%3Asustainability%20OR%20all%3Aemissions"
+      "status": "ok",
+      "items": 40
     }
   ],
-  "verifiedCandidateCount": 2,
+  "verifiedCandidateCount": 3,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
