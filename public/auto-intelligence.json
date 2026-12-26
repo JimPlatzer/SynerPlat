@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T06:09:18.541Z",
-  "weekRange": "2026.12.18—12.25",
+  "updatedAt": "2026-12-26T03:46:35.382Z",
+  "weekRange": "2026.12.19—12.26",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -168,62 +168,6 @@
       "tags": [
         "同行评审状态待核"
       ]
-    },
-    {
-      "id": "doi-10-1038-s41558-026-02812-9",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "学术研究",
-      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.18",
-      "eventDate": "2026.12.18",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1038/s41558-026-02812-9",
-      "tags": [
-        "人工智能",
-        "能源转型",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1038-s43247-026-04331-z",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Household energy use and costs in residential energy transition shaped by climate and electricity rates",
-      "summary": "Abstract The residential sector is transitioning toward distributed energy resources, including photovoltaics, electric vehicles, and heat pumps. Leveraging a multilevel random effects model across 17,903 U.S. and 21,575 California households, we show that household energy outcomes vary by technology adoption and are conditioned by regional climate and energ…",
-      "score": 5,
-      "publishedDate": "2026.12.18",
-      "eventDate": "2026.12.18",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1038/s43247-026-04331-z",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05692-3",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "Determinants of renewable energy consumption and pathways to sustainable production and consumption in Yemen",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.18",
-      "eventDate": "2026.12.18",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05692-3",
-      "tags": [
-        "能源转型",
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
@@ -309,33 +253,6 @@
         "可再生能源",
         "能源转型",
         "工作论文"
-      ]
-    },
-    {
-      "id": "doi-10-1038-s41558-026-02812-9",
-      "date": "2026-12-18",
-      "terms": [
-        "人工智能",
-        "能源转型",
-        "关键矿产"
-      ]
-    },
-    {
-      "id": "doi-10-1038-s43247-026-04331-z",
-      "date": "2026-12-18",
-      "terms": [
-        "新能源",
-        "能源转型",
-        "电力系统"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05692-3",
-      "date": "2026-12-18",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型"
       ]
     },
     {
@@ -663,45 +580,6 @@
         "政策监管",
         "能源转型"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-34272v1",
-      "date": "2026-11-25",
-      "terms": [
-        "人工智能",
-        "数据中心",
-        "能源转型",
-        "电力系统",
-        "水资源",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-34236v1",
-      "date": "2026-11-25",
-      "terms": [
-        "新能源",
-        "能源转型",
-        "电力系统",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "mee-jingjinji-beautiful-china-pilot-progress-meeting-2026-11-25",
-      "date": "2026-11-25",
-      "terms": [
-        "区域环境治理",
-        "政策监管",
-        "污染防治"
-      ]
-    },
-    {
-      "id": "period-www-mee-gov-cn-xxgk-hjyw-202611-t20261125-1187316-shtml",
-      "date": "2026-11-25",
-      "terms": [
-        "区域环境治理",
-        "政策监管"
-      ]
     }
   ],
   "sectorInsights": [
@@ -722,15 +600,15 @@
     "week": {
       "label": "过去一周总结",
       "title": "人工智能、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.18—12.25",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 10 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.12.19—12.26",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 7 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "新能源",
           10
         ],
         [
-          "能源转型",
+          "工作论文",
           9
         ],
         [
@@ -738,27 +616,23 @@
           7
         ],
         [
-          "工作论文",
+          "能源转型",
           7
         ],
         [
           "碳与排放",
+          6
+        ],
+        [
+          "政策监管",
+          5
+        ],
+        [
+          "新兴行业",
           5
         ],
         [
           "人工智能",
-          4
-        ],
-        [
-          "政策监管",
-          4
-        ],
-        [
-          "新兴行业",
-          4
-        ],
-        [
-          "关键矿产",
           3
         ],
         [
@@ -770,10 +644,6 @@
           3
         ],
         [
-          "电力系统",
-          3
-        ],
-        [
           "自然与生物多样性",
           3
         ]
@@ -782,8 +652,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.25—12.25",
-      "copy": "过去30天词频基于 49 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.26—12.26",
+      "copy": "过去30天词频基于 42 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -791,11 +661,11 @@
         ],
         [
           "新能源",
-          8
+          7
         ],
         [
           "能源转型",
-          8
+          6
         ],
         [
           "政策监管",
@@ -812,10 +682,6 @@
         [
           "可再生能源",
           5
-        ],
-        [
-          "电力系统",
-          4
         ],
         [
           "气候风险",
@@ -838,11 +704,11 @@
           4
         ],
         [
-          "企业出海",
-          3
+          "电力系统",
+          4
         ],
         [
-          "水资源",
+          "企业出海",
           3
         ],
         [
@@ -854,6 +720,14 @@
           3
         ],
         [
+          "水资源",
+          3
+        ],
+        [
+          "绿色金融",
+          3
+        ],
+        [
           "数据中心",
           3
         ],
@@ -862,20 +736,8 @@
           3
         ],
         [
-          "绿色金融",
-          3
-        ],
-        [
-          "区域环境治理",
-          3
-        ],
-        [
           "网络安全",
           3
-        ],
-        [
-          "关键矿产",
-          2
         ],
         [
           "学术研究",
@@ -1133,17 +995,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 11
+      "items": 10
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 46
+      "items": 40
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 32
+      "items": 31
     },
     {
       "source": "arXiv",
@@ -1151,7 +1013,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 3,
+  "verifiedCandidateCount": 2,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
