@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T06:44:40.053Z",
-  "weekRange": "2026.12.21—12.28",
+  "updatedAt": "2026-12-29T07:14:44.115Z",
+  "weekRange": "2026.12.22—12.29",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -92,25 +92,6 @@
       "source": "arXiv",
       "url": "http://arxiv.org/abs/2612.38722v1",
       "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-33971v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "High-resolution climatology of compound wind and solar resource droughts across Aotearoa New Zealand",
-      "summary": "To meet its legislated net-zero emissions target, Aotearoa New Zealand will need to significantly expand wind and solar generation. However, greater reliance on these resources increases exposure to resource droughts, when wind speed, solar irradiance, or both are low. We examine the frequency, intensity, duration and spatial extent of daily wind, solar and…",
-      "score": 6,
-      "publishedDate": "2026.12.21",
-      "eventDate": "2026.12.21",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.33971v1",
-      "tags": [
-        "能源转型",
         "气候与碳",
         "预印本·非同行评审"
       ]
@@ -531,8 +512,8 @@
     "week": {
       "label": "过去一周总结",
       "title": "人工智能、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.21—12.28",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 6 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.12.22—12.29",
+      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 5 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "新能源",
@@ -544,30 +525,26 @@
         ],
         [
           "可再生能源",
-          7
-        ],
-        [
-          "碳与排放",
-          7
-        ],
-        [
-          "能源转型",
-          7
+          6
         ],
         [
           "政策监管",
-          5
+          6
         ],
         [
           "新兴行业",
-          5
+          6
+        ],
+        [
+          "碳与排放",
+          6
+        ],
+        [
+          "能源转型",
+          6
         ],
         [
           "人工智能",
-          4
-        ],
-        [
-          "干旱与土地",
           4
         ],
         [
@@ -583,7 +560,7 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.28—12.28",
+      "range": "2026.11.29—12.29",
       "copy": "过去30天词频基于 37 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
@@ -918,17 +895,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 11
+      "items": 7
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 41
+      "items": 23
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 25
+      "items": 38
     },
     {
       "source": "arXiv",
@@ -936,7 +913,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 3,
+  "verifiedCandidateCount": 2,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
