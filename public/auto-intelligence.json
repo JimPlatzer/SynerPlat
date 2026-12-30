@@ -1,46 +1,47 @@
 {
-  "updatedAt": "2026-12-29T07:14:44.115Z",
-  "weekRange": "2026.12.22—12.29",
+  "updatedAt": "2026-12-30T06:37:07.267Z",
+  "weekRange": "2026.12.23—12.30",
   "monthLabel": "2026年12月",
   "stories": [
     {
-      "id": "govuk-www-gov-uk-government-news-fosse-green-energy-development-consent-decisi",
-      "sector": "新能源",
+      "id": "fr-2026-26458",
+      "sector": "高排放行业",
       "relevance": "直接 ESG",
       "event": "政策监管",
-      "title": "Fosse Green Energy development consent decision announced",
-      "summary": "The Fosse Green Energy DCO application has today been granted development consent by the Department for Energy Security and Net Zero.",
-      "score": 6,
-      "publishedDate": "2026.12.22",
-      "eventDate": "2026.12.22",
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory co…",
+      "score": 8,
+      "publishedDate": "2026.12.29",
+      "eventDate": "2026.12.29",
       "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/fosse-green-energy-development-consent-decision-announced",
+      "source": "Environmental Protection Agency",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
       "tags": [
         "气候与碳",
-        "政策法规"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-pm-chairs-first-cabinet-committee-on-artifici",
-      "sector": "人工智能",
-      "relevance": "间接 ESG",
-      "event": "政策监管",
-      "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
-      "summary": "The Prime Minister chaired the first meeting of the Cabinet Committee on Artificial Intelligence yesterday.",
-      "score": 6,
-      "publishedDate": "2026.12.22",
-      "eventDate": "2026.12.22",
-      "dateNote": "发布",
-      "source": "UK Government",
-      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
-      "tags": [
-        "人工智能",
         "政策法规"
       ]
     }
   ],
   "watchlist": [
+    {
+      "id": "arxiv-arxiv-org-abs-2612-46387v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Methanol to dihydrogen conversion catalyzed by [Ru(2,2'-bipyridine)]: DFT insights into the stereoelectronic flexibility of the substrate-bound complex",
+      "summary": "The catalytic conversion of methanol for clean hydrogen release is a promising route toward sustainable energy generation, although availability of catalysts based on tunable bidentate molecular frameworks is limited. Herein, we presented a pyridine-ligated ruthenium-based catalyst that was minimalist and facilitated the complete conversion of methanol to ca…",
+      "score": 7,
+      "publishedDate": "2026.12.29",
+      "eventDate": "2026.12.29",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.46387v1",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-41081v1",
       "sector": "新兴行业",
@@ -95,45 +96,28 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
-    },
-    {
-      "id": "doi-10-1038-s41559-026-03272-2",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "A renewable energy transition that protects biodiversity is feasible and affordable",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.22",
-      "eventDate": "2026.12.22",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1038/s41559-026-03272-2",
-      "tags": [
-        "能源转型",
-        "自然与生物多样性",
-        "同行评审状态待核"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05572-w",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "学术研究",
-      "title": "CSR committee and CSR awards in the context of sustainability strategies and ESG performance",
-      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
-      "score": 5,
-      "publishedDate": "2026.12.22",
-      "eventDate": "2026.12.22",
-      "dateNote": "论文发表",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05572-w",
-      "tags": [
-        "同行评审状态待核"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "fr-2026-26458",
+      "date": "2026-12-29",
+      "terms": [
+        "高排放行业",
+        "政策监管",
+        "碳与排放"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-46387v1",
+      "date": "2026-12-29",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "工作论文"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-41081v1",
       "date": "2026-12-24",
@@ -160,40 +144,6 @@
       "terms": [
         "新能源",
         "工作论文"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-fosse-green-energy-development-consent-decisi",
-      "date": "2026-12-22",
-      "terms": [
-        "新能源",
-        "政策监管",
-        "碳与排放"
-      ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-pm-chairs-first-cabinet-committee-on-artifici",
-      "date": "2026-12-22",
-      "terms": [
-        "人工智能",
-        "政策监管"
-      ]
-    },
-    {
-      "id": "doi-10-1038-s41559-026-03272-2",
-      "date": "2026-12-22",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型",
-        "自然与生物多样性"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05572-w",
-      "date": "2026-12-22",
-      "terms": [
-        "新兴行业"
       ]
     },
     {
@@ -473,36 +423,11 @@
         "高排放行业",
         "工作论文"
       ]
-    },
-    {
-      "id": "doi-10-1007-s43621-026-05082-9",
-      "date": "2026-11-29",
-      "terms": [
-        "企业出海",
-        "电力系统",
-        "气候风险",
-        "供应链与出海"
-      ]
-    },
-    {
-      "id": "doi-10-1007-s43937-026-00227-3",
-      "date": "2026-11-29",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型"
-      ]
     }
   ],
   "sectorInsights": [
     [
-      "人工智能",
-      "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
-      1,
-      "→"
-    ],
-    [
-      "新能源",
+      "高排放行业",
       "过去七日保留 1 条达到主门槛的重大动态；建议结合原文跟踪政策执行、企业暴露与行业传导。",
       1,
       "→"
@@ -511,16 +436,16 @@
   "summary": {
     "week": {
       "label": "过去一周总结",
-      "title": "人工智能、新能源构成过去七日的主要行业信号",
-      "range": "2026.12.22—12.29",
-      "copy": "过去7天当前保留 2 条达到主门槛的重大动态，并展示 5 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "title": "高排放行业构成过去七日的主要行业信号",
+      "range": "2026.12.23—12.30",
+      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 4 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
-          "新能源",
+          "工作论文",
           10
         ],
         [
-          "工作论文",
+          "新能源",
           8
         ],
         [
@@ -528,14 +453,6 @@
           6
         ],
         [
-          "政策监管",
-          6
-        ],
-        [
-          "新兴行业",
-          6
-        ],
-        [
           "碳与排放",
           6
         ],
@@ -544,7 +461,11 @@
           6
         ],
         [
-          "人工智能",
+          "政策监管",
+          4
+        ],
+        [
+          "新兴行业",
           4
         ],
         [
@@ -552,7 +473,7 @@
           4
         ],
         [
-          "自然与生物多样性",
+          "高排放行业",
           4
         ]
       ]
@@ -560,8 +481,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.29—12.29",
-      "copy": "过去30天词频基于 37 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.11.30—12.30",
+      "copy": "过去30天词频基于 33 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -569,7 +490,7 @@
         ],
         [
           "新能源",
-          7
+          6
         ],
         [
           "碳与排放",
@@ -577,11 +498,11 @@
         ],
         [
           "能源转型",
-          6
+          5
         ],
         [
           "政策监管",
-          6
+          5
         ],
         [
           "人工智能",
@@ -589,18 +510,10 @@
         ],
         [
           "可再生能源",
-          5
+          4
         ],
         [
           "高排放行业",
-          4
-        ],
-        [
-          "供应链与出海",
-          4
-        ],
-        [
-          "新兴行业",
           4
         ],
         [
@@ -608,8 +521,16 @@
           4
         ],
         [
+          "供应链与出海",
+          3
+        ],
+        [
+          "新兴行业",
+          3
+        ],
+        [
           "气候风险",
-          4
+          3
         ],
         [
           "企业出海",
@@ -620,15 +541,7 @@
           3
         ],
         [
-          "电力系统",
-          3
-        ],
-        [
           "绿色金融",
-          3
-        ],
-        [
-          "自然与生物多样性",
           3
         ],
         [
@@ -644,7 +557,15 @@
           3
         ],
         [
+          "电力系统",
+          3
+        ],
+        [
           "网络安全",
+          3
+        ],
+        [
+          "自然与生物多样性",
           3
         ],
         [
@@ -663,6 +584,15 @@
     }
   },
   "monthlyHighlights": [
+    {
+      "date": "12.29",
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory co…",
+      "sector": "高排放行业",
+      "source": "Environmental Protection Agency",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+      "score": 8
+    },
     {
       "date": "12.10",
       "title": "Mandatory environmental, social and governance (ESG) disclosure and firm value in emerging markets: evidence from staggered adoption",
@@ -833,15 +763,6 @@
       "source": "Frontiers Media SA",
       "url": "https://doi.org/10.3389/frai.2026.1972681",
       "score": 8
-    },
-    {
-      "date": "10.26",
-      "title": "Energy access, global integration, human development, and institutional complementarity for artificial intelligence development in Africa",
-      "summary": "Abstract Artificial Intelligence is a key driver of economic growth and sustainable development for modern economies. Its development relies heavily on enabling conditions such as access to electricity, globalization, openness, effective regulatory quality, and skilled human capital. This study examined the dynamic relationship between Artificial Intelligenc…",
-      "sector": "人工智能",
-      "source": "Springer Science and Business Media LLC",
-      "url": "https://doi.org/10.1007/s43621-026-05061-0",
-      "score": 8
     }
   ],
   "annualHighlights": [
@@ -895,17 +816,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 7
+      "items": 10
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 23
+      "items": 22
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 38
+      "items": 34
     },
     {
       "source": "arXiv",
