@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:37:07.267Z",
-  "weekRange": "2026.12.23—12.30",
+  "updatedAt": "2026-12-31T06:30:37.253Z",
+  "weekRange": "2026.12.24—12.31",
   "monthLabel": "2026年12月",
   "stories": [
     {
@@ -43,6 +43,25 @@
       ]
     },
     {
+      "id": "arxiv-arxiv-org-abs-2612-48487v1",
+      "sector": "新能源",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Skyward-routing radiative cooler for urban heat mitigation",
+      "summary": "Radiative cooling is a promising passive strategy for dissipating heat into outer space. However, existing radiative coolers face a fundamental challenge in urban heat mitigation. Their specular or diffuse reflection can intensify solar trapping, while omnidirectional thermal emission facilitates longwave radiative exchange with hot canyon surfaces. These ef…",
+      "score": 6,
+      "publishedDate": "2026.12.30",
+      "eventDate": "2026.12.30",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.48487v1",
+      "tags": [
+        "能源转型",
+        "气候与碳",
+        "预印本·非同行评审"
+      ]
+    },
+    {
       "id": "arxiv-arxiv-org-abs-2612-41081v1",
       "sector": "新兴行业",
       "relevance": "直接 ESG",
@@ -59,46 +78,20 @@
         "气候与碳",
         "预印本·非同行评审"
       ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-38744v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure",
-      "summary": "While Steam Methane Reforming (SMR) remains the dominant production technology in the refining sector, its high carbon intensity necessitates transitional pathways that integrate renewable hydrogen production without compromising supply reliability. However, the decarbonization of hydrogen supply is constrained by process requirements that rarely align with…",
-      "score": 6,
-      "publishedDate": "2026.12.23",
-      "eventDate": "2026.12.23",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.38744v1",
-      "tags": [
-        "能源转型",
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-38722v1",
-      "sector": "新能源",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "Robust Operator Learning under Realistic Noise",
-      "summary": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental inter…",
-      "score": 6,
-      "publishedDate": "2026.12.23",
-      "eventDate": "2026.12.23",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.38722v1",
-      "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
-      ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "arxiv-arxiv-org-abs-2612-48487v1",
+      "date": "2026-12-30",
+      "terms": [
+        "新能源",
+        "可再生能源",
+        "能源转型",
+        "碳与排放",
+        "工作论文"
+      ]
+    },
     {
       "id": "fr-2026-26458",
       "date": "2026-12-29",
@@ -404,25 +397,6 @@
         "碳与排放",
         "工作论文"
       ]
-    },
-    {
-      "id": "doi-10-1093-oxfclm-kgag017",
-      "date": "2026-11-30",
-      "terms": [
-        "新能源",
-        "可再生能源",
-        "能源转型",
-        "碳与排放",
-        "绿色金融"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2611-40849v1",
-      "date": "2026-11-30",
-      "terms": [
-        "高排放行业",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
@@ -437,52 +411,52 @@
     "week": {
       "label": "过去一周总结",
       "title": "高排放行业构成过去七日的主要行业信号",
-      "range": "2026.12.23—12.30",
-      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 4 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.12.24—12.31",
+      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 3 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
         [
           "工作论文",
           10
         ],
         [
-          "新能源",
-          8
+          "可再生能源",
+          7
         ],
         [
-          "可再生能源",
-          6
+          "新能源",
+          7
         ],
         [
           "碳与排放",
-          6
+          7
         ],
         [
           "能源转型",
-          6
+          7
         ],
         [
           "政策监管",
-          4
+          5
         ],
         [
           "新兴行业",
-          4
+          5
         ],
         [
           "气候风险",
-          4
+          5
         ],
         [
           "高排放行业",
-          4
+          5
         ]
       ]
     },
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.11.30—12.30",
-      "copy": "过去30天词频基于 33 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.12.01—12.31",
+      "copy": "过去30天词频基于 32 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -541,10 +515,6 @@
           3
         ],
         [
-          "绿色金融",
-          3
-        ],
-        [
           "数据中心",
           3
         ],
@@ -558,6 +528,10 @@
         ],
         [
           "电力系统",
+          3
+        ],
+        [
+          "绿色金融",
           3
         ],
         [
@@ -816,17 +790,17 @@
     {
       "source": "Federal Register",
       "status": "ok",
-      "items": 10
+      "items": 5
     },
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 22
+      "items": 23
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 34
+      "items": 32
     },
     {
       "source": "arXiv",
