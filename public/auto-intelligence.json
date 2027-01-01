@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T06:30:37.253Z",
-  "weekRange": "2026.12.24—12.31",
-  "monthLabel": "2026年12月",
+  "updatedAt": "2027-01-01T07:01:10.253Z",
+  "weekRange": "2026.12.25—01.01",
+  "monthLabel": "2027年1月",
   "stories": [
     {
       "id": "fr-2026-26458",
@@ -43,6 +43,25 @@
       ]
     },
     {
+      "id": "arxiv-arxiv-org-abs-2612-51027v1",
+      "sector": "绿色金融",
+      "relevance": "直接 ESG",
+      "event": "工作论文",
+      "title": "Nature Protecting Benchmarks",
+      "summary": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathway…",
+      "score": 6,
+      "publishedDate": "2026.12.31",
+      "eventDate": "2026.12.31",
+      "dateNote": "预印本发布",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.51027v1",
+      "tags": [
+        "气候与碳",
+        "自然与生物多样性",
+        "预印本·非同行评审"
+      ]
+    },
+    {
       "id": "arxiv-arxiv-org-abs-2612-48487v1",
       "sector": "新能源",
       "relevance": "直接 ESG",
@@ -62,25 +81,47 @@
       ]
     },
     {
-      "id": "arxiv-arxiv-org-abs-2612-41081v1",
-      "sector": "新兴行业",
-      "relevance": "直接 ESG",
-      "event": "工作论文",
-      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
-      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent speckle noise, large within-class and small between-class variance in backscattering from glacier facies…",
-      "score": 6,
-      "publishedDate": "2026.12.24",
-      "eventDate": "2026.12.24",
-      "dateNote": "预印本发布",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.41081v1",
+      "id": "doi-10-1016-j-energy-2026-143722",
+      "sector": "人工智能",
+      "relevance": "间接 ESG",
+      "event": "学术研究",
+      "title": "Collaborative Planning of Water-Recovery-Equipped Internet Data Centers and Renewable Energy Sources for Enhanced Environmental Sustainability in Water–Energy Nexus Systems",
+      "summary": "原始来源已通过可访问性核验；请打开原文查看完整内容。",
+      "score": 5,
+      "publishedDate": "2027.01.01",
+      "eventDate": "2027.01.01",
+      "dateNote": "论文发表",
+      "source": "Elsevier BV",
+      "url": "https://doi.org/10.1016/j.energy.2026.143722",
       "tags": [
-        "气候与碳",
-        "预印本·非同行评审"
+        "人工智能",
+        "能源转型",
+        "同行评审状态待核"
       ]
     }
   ],
   "keywordEvents": [
+    {
+      "id": "doi-10-1016-j-energy-2026-143722",
+      "date": "2027-01-01",
+      "terms": [
+        "人工智能",
+        "数据中心",
+        "可再生能源",
+        "能源转型",
+        "水资源"
+      ]
+    },
+    {
+      "id": "arxiv-arxiv-org-abs-2612-51027v1",
+      "date": "2026-12-31",
+      "terms": [
+        "绿色金融",
+        "政策监管",
+        "自然与生物多样性",
+        "工作论文"
+      ]
+    },
     {
       "id": "arxiv-arxiv-org-abs-2612-48487v1",
       "date": "2026-12-30",
@@ -369,34 +410,6 @@
         "供应链与出海",
         "工作论文"
       ]
-    },
-    {
-      "id": "govuk-www-gov-uk-government-news-serious-pollution-incidents-reduce-but-more-t",
-      "date": "2026-12-01",
-      "terms": [
-        "高排放行业",
-        "政策监管",
-        "污染防治"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-01972v1",
-      "date": "2026-12-01",
-      "terms": [
-        "高排放行业",
-        "碳与排放",
-        "水资源",
-        "工作论文"
-      ]
-    },
-    {
-      "id": "arxiv-arxiv-org-abs-2612-01549v1",
-      "date": "2026-12-01",
-      "terms": [
-        "高排放行业",
-        "碳与排放",
-        "工作论文"
-      ]
     }
   ],
   "sectorInsights": [
@@ -411,15 +424,23 @@
     "week": {
       "label": "过去一周总结",
       "title": "高排放行业构成过去七日的主要行业信号",
-      "range": "2026.12.24—12.31",
-      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 3 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
+      "range": "2026.12.25—01.01",
+      "copy": "过去7天当前保留 1 条达到主门槛的重大动态，并展示 4 条已核验新增观察；词频同时纳入同期研究资料。所有内容在正式引用前仍应打开原文复核。",
       "words": [
+        [
+          "可再生能源",
+          10
+        ],
         [
           "工作论文",
           10
         ],
         [
-          "可再生能源",
+          "能源转型",
+          10
+        ],
+        [
+          "政策监管",
           7
         ],
         [
@@ -431,19 +452,23 @@
           7
         ],
         [
-          "能源转型",
-          7
-        ],
-        [
-          "政策监管",
+          "人工智能",
           5
         ],
         [
-          "新兴行业",
+          "数据中心",
           5
         ],
         [
-          "气候风险",
+          "水资源",
+          5
+        ],
+        [
+          "绿色金融",
+          5
+        ],
+        [
+          "自然与生物多样性",
           5
         ],
         [
@@ -455,8 +480,8 @@
     "month": {
       "label": "过去一个月总结",
       "title": "过去30天政策、产业与研究信号持续滚动更新",
-      "range": "2026.12.01—12.31",
-      "copy": "过去30天词频基于 32 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
+      "range": "2026.12.02—01.01",
+      "copy": "过去30天词频基于 31 条去重后的重大动态、新增观察、月度重点与研究资料生成，用于识别持续出现而非单日爆发的主题。",
       "words": [
         [
           "工作论文",
@@ -467,11 +492,11 @@
           6
         ],
         [
-          "碳与排放",
+          "能源转型",
           6
         ],
         [
-          "能源转型",
+          "人工智能",
           5
         ],
         [
@@ -479,16 +504,12 @@
           5
         ],
         [
-          "人工智能",
+          "碳与排放",
           5
         ],
         [
           "可再生能源",
-          4
-        ],
-        [
-          "高排放行业",
-          4
+          5
         ],
         [
           "气候披露",
@@ -519,11 +540,19 @@
           3
         ],
         [
-          "水资源",
+          "绿色金融",
           3
         ],
         [
-          "污染防治",
+          "自然与生物多样性",
+          3
+        ],
+        [
+          "高排放行业",
+          3
+        ],
+        [
+          "水资源",
           3
         ],
         [
@@ -531,15 +560,7 @@
           3
         ],
         [
-          "绿色金融",
-          3
-        ],
-        [
           "网络安全",
-          3
-        ],
-        [
-          "自然与生物多样性",
           3
         ],
         [
@@ -548,6 +569,10 @@
         ],
         [
           "干旱与土地",
+          2
+        ],
+        [
+          "污染防治",
           2
         ],
         [
@@ -795,12 +820,12 @@
     {
       "source": "GOV.UK",
       "status": "ok",
-      "items": 23
+      "items": 22
     },
     {
       "source": "Crossref",
       "status": "ok",
-      "items": 32
+      "items": 33
     },
     {
       "source": "arXiv",
@@ -808,7 +833,7 @@
       "items": 40
     }
   ],
-  "verifiedCandidateCount": 2,
+  "verifiedCandidateCount": 3,
   "materialityThreshold": {
     "policy": 6,
     "academic": 8,
